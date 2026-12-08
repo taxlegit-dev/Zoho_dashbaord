@@ -1,0 +1,4515 @@
+{
+ "id": "Saarthi_Motors_Pumps_Pvt_Ltd",
+ "company": "Saarthi Motors & Pumps Pvt Ltd",
+ "asOf": "2026-12-08",
+ "source": "Zoho",
+ "inputs": {
+  "cash": 2639122,
+  "receivables": 3264480,
+  "payables": 888068,
+  "netSales90": 1700380,
+  "interestRate": 12
+ },
+ "ageing": [
+  {
+   "bucket": "Not due",
+   "amount": 602980
+  },
+  {
+   "bucket": "1-30",
+   "amount": 230100
+  },
+  {
+   "bucket": "31-60",
+   "amount": 1085600
+  },
+  {
+   "bucket": "61-90",
+   "amount": 950500
+  },
+  {
+   "bucket": "91-180",
+   "amount": 147500
+  },
+  {
+   "bucket": "180+",
+   "amount": 247800
+  }
+ ],
+ "monthly": [
+  {
+   "m": "2026-04",
+   "sales": 346920,
+   "receipts": 99120,
+   "purchases": 0,
+   "payments": 0
+  },
+  {
+   "m": "2026-05",
+   "sales": 92040,
+   "receipts": 0,
+   "purchases": 21000,
+   "payments": 21000
+  },
+  {
+   "m": "2026-06",
+   "sales": 157412,
+   "receipts": 101952,
+   "purchases": 233400,
+   "payments": 21000
+  },
+  {
+   "m": "2026-07",
+   "sales": 266680,
+   "receipts": 118000,
+   "purchases": 63560,
+   "payments": 21000
+  },
+  {
+   "m": "2026-08",
+   "sales": 1150500,
+   "receipts": 148680,
+   "purchases": 127200,
+   "payments": 63560
+  },
+  {
+   "m": "2026-09",
+   "sales": 920400,
+   "receipts": 0,
+   "purchases": 499360,
+   "payments": 368380
+  },
+  {
+   "m": "2026-10",
+   "sales": 315060,
+   "receipts": 318000,
+   "purchases": 570888,
+   "payments": 246860
+  },
+  {
+   "m": "2026-11",
+   "sales": 833080,
+   "receipts": 138060,
+   "purchases": 15340,
+   "payments": 84960
+  }
+ ],
+ "position": {
+  "revenue": 3449400,
+  "receivables": 3264480,
+  "payables": 888068,
+  "advances_to_vendors": 184080,
+  "cash_bank": 2639122,
+  "duties_taxes_net": 405744,
+  "working_capital": 8157630,
+  "dso": 238.5,
+  "dpo": 107.5,
+  "ccc": 131.0,
+  "period_from": "2026-04-01",
+  "days": 252
+ },
+ "sync": {
+  "date": "2026-12-08",
+  "vouchers": 78,
+  "health": 92
+ },
+ "findings": [
+  {
+   "id": "Z-UC2-1",
+   "uc": "UC2",
+   "party": "Apex Pumps Pvt Ltd",
+   "title": "Apex Pumps Pvt Ltd: Credit utilisation 122.5% of ₹10.00 L",
+   "severity": "critical",
+   "type": "credit_alert",
+   "action": "Credit-limit alert",
+   "label": "Credit-limit alert",
+   "kind": "protect",
+   "amount": 225440,
+   "days": 0,
+   "why": "Outstanding ₹8,12,440 + open sales order ₹4,13,000 = ₹12,25,440 against a ₹10,00,000 limit.",
+   "subject": "Account review - Apex Pumps Pvt Ltd",
+   "body": "Dear Apex Pumps Pvt Ltd,\n\nYour account with Saarthi Motors & Pumps Pvt Ltd currently stands at ₹12,25,440 against an agreed credit limit of ₹10,00,000.\nNew orders can be released once the overdue invoices are cleared.\n\nRegards,\nCredit Control, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "credit_controller",
+   "root": "Exposure is ₹2,25,440 over the approved limit, and the open order would push it further on dispatch",
+   "rule": "UC2.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Contact credit limit ₹10,00,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1003 balance ₹2,60,200",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1004 balance ₹5,52,240",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "SO-2001 open · ₹4,13,000 · not invoiced",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "exposure computed from open invoices and open sales orders against the limit on the Zoho contact",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Credit hold flagged to sales; reviewed again in 7 days",
+   "closure": "Utilisation drops below 80% on the next sync, or a new limit is set in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Put new orders on credit hold",
+    "Ask for payment of the oldest invoices",
+    "Credit controller + sales head review the limit"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Outstanding",
+      "₹8,12,440"
+     ],
+     [
+      "Open SO",
+      "₹4,13,000"
+     ],
+     [
+      "Limit",
+      "₹10,00,000"
+     ],
+     [
+      "Utilisation",
+      "122.5%"
+     ],
+     [
+      "Over limit",
+      "₹2,25,440"
+     ],
+     [
+      "Exposure",
+      "₹12,25,440"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC4-1",
+   "uc": "UC4",
+   "party": "Bharat Copper Industries",
+   "title": "Bharat Copper Industries: Duplicate bill BCI/2026/451 = BCI/2026/0451",
+   "severity": "high",
+   "type": "payment_hold",
+   "action": "Payment hold & supplier query",
+   "label": "Payment hold & supplier query",
+   "kind": "saved",
+   "amount": 184080,
+   "days": 0,
+   "why": "BCI/2026/0451 (12-09-2026) and BCI/2026/451 (15-09-2026) are the same supplier invoice — only the leading zero differs. BCI/2026/0451 is already paid; BCI/2026/451 is open for ₹1,84,080.",
+   "subject": "Please confirm invoice BCI/2026/0451 - possible duplicate",
+   "body": "Dear Bharat Copper Industries,\n\nOur books show invoice BCI/2026/0451 for ₹1,84,080 twice (BCI/2026/0451 and BCI/2026/451). We paid it once on 30-09-2026.\n\nPlease send your account statement so we can remove the duplicate.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Same GSTIN, same amount, same item and quantity, normalised bill number identical: one supplier invoice entered twice",
+   "rule": "UC4.zoho",
+   "refs": "BCI/2026/451",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "BCI/2026/0451 · Bharat Copper Industries · 12-09-2026 · ₹1,84,080 · paid",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "BCI/2026/451 · Bharat Copper Industries · 15-09-2026 · ₹1,84,080 · open ₹1,84,080",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "GST data",
+     "result": "Both bills carry GSTIN 09ZZZCZ0012Z1ZV",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-011 paid BCI/2026/0451 on 30-09-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "same GSTIN, amount and item; the second entry has no separate delivery",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment held; supplier asked for a statement",
+   "closure": "The duplicate is voided, or a refund / vendor credit appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Mark BCI/2026/451 on hold / void after the supplier confirms",
+    "Ask the supplier for a statement",
+    "Accounts manager confirms"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "GSTIN",
+      "09ZZZCZ0012Z1ZV"
+     ],
+     [
+      "Amount",
+      "₹1,84,080"
+     ],
+     [
+      "Original",
+      "BCI/2026/0451 · Bharat Copper Industries"
+     ],
+     [
+      "Duplicate",
+      "BCI/2026/451 · Bharat Copper Industries"
+     ],
+     [
+      "Payment stopped",
+      "₹1,84,080"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC4-3",
+   "uc": "UC4",
+   "party": "Bharat Copper Industries",
+   "title": "Bharat Copper Industries: VPAY-012 paid with no bill — likely paid twice",
+   "severity": "high",
+   "type": "payment_hold",
+   "action": "Payment hold & supplier query",
+   "label": "Payment hold & supplier query",
+   "kind": "saved",
+   "amount": 184080,
+   "days": 0,
+   "why": "₹1,84,080 paid on 01-10-2026 against no bill, one day after VPAY-011 paid BCI/2026/0451 for the same amount. Zoho shows it as unused vendor credit.",
+   "subject": "Refund or adjustment request - VPAY-012",
+   "body": "Dear Bharat Copper Industries,\n\nOn 01-10-2026 we paid ₹1,84,080 (ref VPAY-012), a day after paying invoice BCI/2026/0451 for the same amount (VPAY-011). It does not relate to any open invoice.\n\nPlease refund it or confirm it will be adjusted against your next invoice.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "A payment with no bill and the same amount as a payment made the day before is the pattern of a double payment",
+   "rule": "UC4.zoho",
+   "refs": "VPAY-012",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-012 · 01-10-2026 · ₹1,84,080 · bill: none",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-011 · 30-09-2026 · ₹1,84,080 · paid BCI/2026/0451",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Vendor shows unused credit ₹1,84,080",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "Bank UTR to be checked against the statement",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "same GSTIN, amount and item; the second entry has no separate delivery",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment held; supplier asked for a statement",
+   "closure": "The duplicate is voided, or a refund / vendor credit appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Check the bank statement for both UTRs",
+    "Ask the supplier to refund or adjust against the next bill",
+    "Do not pay BCI/2026/451"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Payment",
+      "VPAY-012"
+     ],
+     [
+      "Date",
+      "01-10-2026"
+     ],
+     [
+      "Amount",
+      "₹1,84,080"
+     ],
+     [
+      "Twin",
+      "VPAY-011"
+     ],
+     [
+      "Cash to recover or adjust",
+      "₹1,84,080"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC4-2",
+   "uc": "UC4",
+   "party": "Precision Bearing Co.",
+   "title": "Precision Bearing Co.: PBL-778 booked under two vendor masters",
+   "severity": "high",
+   "type": "payment_hold",
+   "action": "Payment hold & supplier query",
+   "label": "Payment hold & supplier query",
+   "kind": "saved",
+   "amount": 53100,
+   "days": 0,
+   "why": "Invoice PBL-778 for ₹53,100 is booked under Precision Bearings Ltd (paid) and again under Precision Bearing Co. (open). Both masters share GSTIN 06ZZZCZ0013Z1Z0.",
+   "subject": "Please confirm invoice PBL-778 - possible duplicate",
+   "body": "Dear Precision Bearings Ltd,\n\nOur books show invoice PBL-778 for ₹53,100 twice (PBL-778 under two supplier names). We paid it once on 25-09-2026.\n\nPlease send your account statement so we can remove the duplicate.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Two vendor masters with one GSTIN let the same invoice be paid twice. The second master should be merged and blocked",
+   "rule": "UC4.zoho",
+   "refs": "PBL-778",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PBL-778 · Precision Bearings Ltd · 01-08-2026 · ₹53,100 · paid",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PBL-778 · Precision Bearing Co. · 03-08-2026 · ₹53,100 · open ₹53,100",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "GST data",
+     "result": "Both bills carry GSTIN 06ZZZCZ0013Z1Z0",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-010 paid PBL-778 on 25-09-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "same GSTIN, amount and item; the second entry has no separate delivery",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment held; supplier asked for a statement",
+   "closure": "The duplicate is voided, or a refund / vendor credit appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Mark PBL-778 on hold / void after the supplier confirms",
+    "Merge the duplicate vendor master and block it",
+    "Accounts manager confirms"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "GSTIN",
+      "06ZZZCZ0013Z1Z0"
+     ],
+     [
+      "Amount",
+      "₹53,100"
+     ],
+     [
+      "Original",
+      "PBL-778 · Precision Bearings Ltd"
+     ],
+     [
+      "Duplicate",
+      "PBL-778 · Precision Bearing Co."
+     ],
+     [
+      "Payment stopped",
+      "₹53,100"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-2",
+   "uc": "UC1",
+   "party": "Apex Pumps Pvt Ltd",
+   "title": "Apex Pumps Pvt Ltd: ₹8,12,440 overdue · reminder level 4",
+   "severity": "high",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 812440,
+   "days": 90,
+   "why": "2 invoices past due, oldest 90 days (INV-1003). Level 4 wording from the playbook.",
+   "subject": "Final notice - ₹8,12,440 overdue",
+   "body": "Dear Apex Pumps Pvt Ltd,\n\nThis is a final notice for invoices totalling ₹8,12,440, overdue by up to 90 days:\n  INV-1003 dated 10-08-2026 · ₹2,60,200 · 90 days overdue\n  INV-1004 dated 15-09-2026 · ₹5,52,240 · 54 days overdue\n\nUnless payment or an agreed settlement plan is received within 7 days, we will place further dispatches on hold and may initiate recovery proceedings.\n\nRegards,\nManagement, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 90 days against 30-day terms. No unapplied receipt or open credit note explains the gap",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1003 · 10-08-2026 · total ₹4,60,200 · balance ₹2,60,200 · due 09-09-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1004 · 15-09-2026 · total ₹5,52,240 · balance ₹5,52,240 · due 15-10-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: RCPT-001, RCPT-005, RCPT-006",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No credit note on file",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Finance head calls the customer within 2 days",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1003, INV-1004"
+     ],
+     [
+      "Oldest",
+      "90 days"
+     ],
+     [
+      "Terms",
+      "Net 30"
+     ],
+     [
+      "Level",
+      "L4"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹8,12,440"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹8,124"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-6",
+   "uc": "UC1",
+   "party": "Western Fluid Systems",
+   "title": "Western Fluid Systems: ₹6,90,300 overdue · reminder level 4",
+   "severity": "high",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 690300,
+   "days": 69,
+   "why": "1 invoice past due, oldest 69 days (INV-1008). Level 4 wording from the playbook.",
+   "subject": "Final notice - ₹6,90,300 overdue",
+   "body": "Dear Western Fluid Systems,\n\nThis is a final notice for invoices totalling ₹6,90,300, overdue by up to 69 days:\n  INV-1008 dated 01-08-2026 · ₹6,90,300 · 69 days overdue\n\nUnless payment or an agreed settlement plan is received within 7 days, we will place further dispatches on hold and may initiate recovery proceedings.\n\nRegards,\nManagement, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 69 days against 60-day terms. No unapplied receipt or open credit note explains the gap",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1008 · 01-08-2026 · total ₹6,90,300 · balance ₹6,90,300 · due 30-09-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: none",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No credit note on file",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Finance head calls the customer within 2 days",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1008"
+     ],
+     [
+      "Oldest",
+      "69 days"
+     ],
+     [
+      "Terms",
+      "Net 60"
+     ],
+     [
+      "Level",
+      "L4"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹6,90,300"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹6,903"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC3-3",
+   "uc": "UC3",
+   "party": "Apex Pumps Pvt Ltd",
+   "title": "Apex Pumps Pvt Ltd: Hold SO-2001 — ₹8,12,440 already overdue",
+   "severity": "high",
+   "type": "dispatch_hold",
+   "action": "Dispatch-hold request",
+   "label": "Dispatch-hold request",
+   "kind": "protect",
+   "amount": 413000,
+   "days": 90,
+   "why": "Open sales order (next dispatch) SO-2001 (08-12-2026, ₹4,13,000) raised while INV-1003, INV-1004 were past due (oldest 90 days at the time).",
+   "subject": "Dispatch on hold - Apex Pumps Pvt Ltd",
+   "body": "Dear Apex Pumps Pvt Ltd,\n\nWe value your business. As invoices totalling ₹8,12,440 are past due (oldest 90 days), further dispatches including SO-2001 are on hold until payment is received or a payment plan is agreed.\n\nPlease share your payment date so we can release the goods without delay.\n\nRegards,\nFinance Head, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "finance_head",
+   "root": "Goods kept moving to a customer with ₹8,12,440 overdue. Every new dispatch adds to the amount at risk",
+   "rule": "UC3.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Open sales order (next dispatch) SO-2001 · 08-12-2026 · ₹4,13,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1003 due 09-09-2026 · balance ₹2,60,200",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1004 due 15-10-2026 · balance ₹5,52,240",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No exception approval recorded in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "dispatch documents dated after the overdue bills; no exception approval on file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Hold request logged; the warehouse acts on the decision",
+   "closure": "Overdue is paid, or an authorised exception (who and why) is recorded",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Finance head puts the open order on hold",
+    "Release only after payment or a recorded exception",
+    "Tell sales today"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Overdue then",
+      "₹8,12,440"
+     ],
+     [
+      "Oldest",
+      "90 days"
+     ],
+     [
+      "New exposure",
+      "₹4,13,000"
+     ],
+     [
+      "Exception approval",
+      "None on file"
+     ],
+     [
+      "Dispatch value protected",
+      "₹4,13,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC3-2",
+   "uc": "UC3",
+   "party": "Ganga Agro Equipments",
+   "title": "Ganga Agro Equipments: INV-1016 + DC-301 dispatched while ₹3,95,300 overdue",
+   "severity": "high",
+   "type": "dispatch_hold",
+   "action": "Dispatch-hold request",
+   "label": "Dispatch-hold request",
+   "kind": "protect",
+   "amount": 99120,
+   "days": 187,
+   "why": "Invoice INV-1016 (08-11-2026, ₹99,120); Delivery challan DC-301 (08-11-2026, ₹99,120) raised while INV-1001, INV-1002 were past due (oldest 187 days at the time).",
+   "subject": "Dispatch on hold - Ganga Agro Equipments",
+   "body": "Dear Ganga Agro Equipments,\n\nWe value your business. As invoices totalling ₹3,95,300 are past due (oldest 187 days), further dispatches are on hold until payment is received or a payment plan is agreed.\n\nPlease share your payment date so we can release the goods without delay.\n\nRegards,\nFinance Head, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "finance_head",
+   "root": "Goods kept moving to a customer with ₹3,95,300 overdue. Every new dispatch adds to the amount at risk",
+   "rule": "UC3.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Invoice INV-1016 · 08-11-2026 · ₹99,120",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Delivery challan DC-301 · 08-11-2026 · ₹99,120",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1001 due 05-05-2026 · balance ₹2,47,800",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1002 due 20-07-2026 · balance ₹1,47,500",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No exception approval recorded in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "dispatch documents dated after the overdue bills; no exception approval on file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Hold request logged; the warehouse acts on the decision",
+   "closure": "Overdue is paid, or an authorised exception (who and why) is recorded",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Record why dispatch was allowed",
+    "Block further dispatch until the oldest invoice is paid"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Overdue then",
+      "₹3,95,300"
+     ],
+     [
+      "Oldest",
+      "187 days"
+     ],
+     [
+      "New exposure",
+      "₹99,120"
+     ],
+     [
+      "Exception approval",
+      "None on file"
+     ],
+     [
+      "Dispatch value protected",
+      "₹99,120"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC2-3",
+   "uc": "UC2",
+   "party": "Western Fluid Systems",
+   "title": "Western Fluid Systems: No credit limit set · ₹6,90,300 exposure",
+   "severity": "high",
+   "type": "credit_alert",
+   "action": "Credit-limit review",
+   "label": "Credit-limit review",
+   "kind": "protect",
+   "amount": 690300,
+   "days": 0,
+   "why": "Customer has no credit limit in Zoho while ₹6,90,300 is outstanding.",
+   "subject": "Credit limit needed - Western Fluid Systems",
+   "body": "Hi,\n\nWestern Fluid Systems has no credit limit in Zoho Books while ₹6,90,300 is outstanding (all of it overdue).\nPlease propose a limit and approval so new orders are controlled.\n\nFlowIQ",
+   "owner": "credit_controller",
+   "root": "Without a limit, Zoho will never stop a new order. Exposure above ₹5,00,000 with no approved limit breaks the credit policy",
+   "rule": "UC2.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Not available",
+     "result": "Contact record: customer_credit_limit is blank",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1008 balance ₹6,90,300",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "exposure computed from open invoices and open sales orders against the limit on the Zoho contact",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Credit hold flagged to sales; reviewed again in 7 days",
+   "closure": "Utilisation drops below 80% on the next sync, or a new limit is set in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Credit controller proposes a limit",
+    "Sales head approves",
+    "Enter the limit on the Zoho contact"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Exposure",
+      "₹6,90,300"
+     ],
+     [
+      "Limit",
+      "Not set"
+     ],
+     [
+      "Terms",
+      "Net 60"
+     ],
+     [
+      "Exposure brought under a limit",
+      "₹6,90,300"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC18-2",
+   "uc": "UC18",
+   "party": "Shree Steel Rollers",
+   "title": "Shree Steel Rollers: MSME Micro bill SSR-1190 unpaid 181 days",
+   "severity": "high",
+   "type": "msme_dues",
+   "action": "MSME payment",
+   "label": "MSME payment",
+   "kind": "protect",
+   "amount": 212400,
+   "days": 181,
+   "why": "₹2,12,400 owed since 10-06-2026 — 136 days past the 45-day limit.",
+   "subject": "Payment of SSR-1190",
+   "body": "Dear Shree Steel Rollers,\n\nWe are releasing payment of ₹2,12,400 against invoice SSR-1190 dated 10-06-2026 in this week's payment run. We apologise for the delay.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Unpaid at 31-03-2027, the expense is disallowed for this year under s.43B(h); MSMED Act interest at 3x the RBI bank rate keeps compounding monthly",
+   "rule": "UC18.zoho",
+   "refs": "SSR-1190",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "SSR-1190 · 10-06-2026 · due 25-07-2026 · balance ₹2,12,400",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Vendor master: MSME Micro, Net 45",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No payment against this bill",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "MSME status from the vendor master; limit from the agreed credit terms",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Bill added to the next payment run; interest provided",
+   "closure": "Payment to the MSME supplier appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Pay in the next payment run (UC19 puts it first)",
+    "Book the MSMED interest provision",
+    "Finance head approves"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Bill date",
+      "10-06-2026"
+     ],
+     [
+      "Days unpaid",
+      181
+     ],
+     [
+      "MSME",
+      "Micro"
+     ],
+     [
+      "Balance",
+      "₹2,12,400"
+     ],
+     [
+      "Deduction at risk (s.43B(h))",
+      "₹2,12,400"
+     ],
+     [
+      "MSMED interest so far (est.)",
+      "₹15,883"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC4-4",
+   "uc": "UC4",
+   "party": "Ambala Packaging Works",
+   "title": "Ambala Packaging Works: Cash ₹14,000 to one payee on 14-10-2026 — s.40A(3)",
+   "severity": "medium",
+   "type": "payment_hold",
+   "action": "s.40A(3) tax note",
+   "label": "s.40A(3) tax note",
+   "kind": "saved",
+   "amount": 14000,
+   "days": 0,
+   "why": "VPAY-015 ₹8,000 + VPAY-016 ₹6,000 paid in cash the same day for APW-251. Split payments still count together.",
+   "subject": "s.40A(3) cash payment - Ambala Packaging Works",
+   "body": "Hi,\n\nVPAY-015 and VPAY-016 on 14-10-2026 paid ₹14,000 in cash to Ambala Packaging Works. This crosses the ₹10,000 daily cash limit of s.40A(3).\nPlease move this vendor to bank payments and note it for the tax audit.\n\nFlowIQ",
+   "owner": "accounts_payable",
+   "root": "Income-tax s.40A(3) disallows expenditure paid in cash above ₹10,000 to one person in a day. The split into two vouchers does not avoid it",
+   "rule": "UC4.zoho",
+   "refs": "VPAY-015, VPAY-016",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-015 · 14-10-2026 · ₹8,000 · Cash · APW-251",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-016 · 14-10-2026 · ₹6,000 · Cash · APW-251",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "same GSTIN, amount and item; the second entry has no separate delivery",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment held; supplier asked for a statement",
+   "closure": "The duplicate is voided, or a refund / vendor credit appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Pay this vendor by bank only",
+    "Tag the expense for the tax audit (Form 3CD cl. 21)",
+    "Brief the cashier"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Payments",
+      "VPAY-015, VPAY-016"
+     ],
+     [
+      "Total",
+      "₹14,000"
+     ],
+     [
+      "Paid from",
+      "Petty Cash"
+     ],
+     [
+      "Bill",
+      "APW-251"
+     ],
+     [
+      "Disallowance",
+      "₹14,000"
+     ],
+     [
+      "Tax at 25.17%",
+      "₹3,524"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-1",
+   "uc": "UC1",
+   "party": "Ganga Agro Equipments",
+   "title": "Ganga Agro Equipments: ₹3,95,300 overdue · reminder level 4",
+   "severity": "medium",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 395300,
+   "days": 217,
+   "why": "2 invoices past due, oldest 217 days (INV-1001). Level 4 wording from the playbook.",
+   "subject": "Final notice - ₹3,95,300 overdue",
+   "body": "Dear Ganga Agro Equipments,\n\nThis is a final notice for invoices totalling ₹3,95,300, overdue by up to 217 days:\n  INV-1001 dated 05-04-2026 · ₹2,47,800 · 217 days overdue\n  INV-1002 dated 20-06-2026 · ₹1,47,500 · 141 days overdue\n\nUnless payment or an agreed settlement plan is received within 7 days, we will place further dispatches on hold and may initiate recovery proceedings.\n\nRegards,\nManagement, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 217 days against 30-day terms. No unapplied receipt or open credit note explains the gap",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1001 · 05-04-2026 · total ₹2,47,800 · balance ₹2,47,800 · due 05-05-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1002 · 20-06-2026 · total ₹1,47,500 · balance ₹1,47,500 · due 20-07-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: none",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No credit note on file",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Finance head calls the customer within 2 days",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1001, INV-1002"
+     ],
+     [
+      "Oldest",
+      "217 days"
+     ],
+     [
+      "Terms",
+      "Net 30"
+     ],
+     [
+      "Level",
+      "L4"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹3,95,300"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹3,953"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-3",
+   "uc": "UC1",
+   "party": "Delhi Electro Traders",
+   "title": "Delhi Electro Traders: ₹3,68,160 overdue · reminder level 3",
+   "severity": "medium",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 368160,
+   "days": 53,
+   "why": "1 invoice past due, oldest 53 days (INV-1005). Level 3 wording from the playbook.",
+   "subject": "Escalation - ₹3,68,160 overdue, payment date required",
+   "body": "Dear Delhi Electro Traders,\n\nInvoices totalling ₹3,68,160 are now 53 days overdue:\n  INV-1005 dated 01-09-2026 · ₹3,68,160 · 53 days overdue\n\nWe request a firm payment date in writing within 3 working days. Further supplies may be reviewed until this is settled.\n\nRegards,\nFinance Head, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 53 days against 45-day terms. No unapplied receipt or open credit note explains the gap",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1005 · 01-09-2026 · total ₹3,68,160 · balance ₹3,68,160 · due 16-10-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: RCPT-003, RCPT-008",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No credit note on file",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Finance head calls the customer within 2 days",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1005"
+     ],
+     [
+      "Oldest",
+      "53 days"
+     ],
+     [
+      "Terms",
+      "Net 45"
+     ],
+     [
+      "Level",
+      "L3"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹3,68,160"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹3,682"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-7",
+   "uc": "UC1",
+   "party": "Deccan Motors & Controls",
+   "title": "Deccan Motors & Controls: ₹2,30,100 overdue · reminder level 1",
+   "severity": "medium",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 230100,
+   "days": 3,
+   "why": "1 invoice past due, oldest 3 days (INV-1009). Level 1 wording from the playbook.",
+   "subject": "Payment reminder - ₹2,30,100 outstanding",
+   "body": "Dear Deccan Motors & Controls,\n\nOur records show the following invoices are now past due:\n  INV-1009 dated 05-11-2026 · ₹2,30,100 · 3 days overdue\n\nTotal outstanding: ₹2,30,100. We would appreciate payment at the earliest, or a note if anything is pending from our side.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 3 days against 30-day terms. No unapplied receipt or open credit note explains the gap",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1009 · 05-11-2026 · total ₹2,30,100 · balance ₹2,30,100 · due 05-12-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: RCPT-004",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No credit note on file",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Log a promise-to-pay date",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1009"
+     ],
+     [
+      "Oldest",
+      "3 days"
+     ],
+     [
+      "Terms",
+      "Net 30"
+     ],
+     [
+      "Level",
+      "L1"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹2,30,100"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹2,301"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-4",
+   "uc": "UC1",
+   "party": "Kurukshetra Cold Storage",
+   "title": "Kurukshetra Cold Storage: Apply unapplied receipt RCPT-007 to INV-1006",
+   "severity": "medium",
+   "type": "reminder",
+   "action": "Receipt matching task",
+   "label": "Receipt matching task",
+   "kind": "cash",
+   "amount": 118000,
+   "days": 0,
+   "why": "₹1,18,000 received on 25-10-2026 is sitting unapplied while INV-1006 still shows overdue.",
+   "subject": "Internal: apply RCPT-007 to INV-1006",
+   "body": "Team,\n\nRCPT-007 dated 25-10-2026 for ₹1,18,000 from Kurukshetra Cold Storage is unapplied in Zoho Books.\nIt matches INV-1006 (balance ₹1,18,000) exactly. Please apply it today so the reminder run uses the right balance.\n\nFlowIQ",
+   "owner": "accounts_receivable",
+   "root": "The customer paid, but Zoho still shows the invoice as overdue. Applying the receipt cleans the ledger and stops a wrong reminder",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Customer payment RCPT-007 (UTR-RCPT-007) · ₹1,18,000 · unused ₹1,18,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1006 balance ₹1,18,000 · due 20-10-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Contact balance shows unused credits ₹1,18,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Open RCPT-007 in Zoho Books → Apply to invoices",
+    "Apply ₹1,18,000 to INV-1006",
+    "Re-run the overdue check before any reminder"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Receipt",
+      "RCPT-007"
+     ],
+     [
+      "Received",
+      "25-10-2026"
+     ],
+     [
+      "Unused",
+      "₹1,18,000"
+     ],
+     [
+      "Matches",
+      "INV-1006 exactly"
+     ],
+     [
+      "Overdue after applying",
+      "₹47,200"
+     ],
+     [
+      "Ledger accuracy",
+      "Clean"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC3-1",
+   "uc": "UC3",
+   "party": "Delhi Electro Traders",
+   "title": "Delhi Electro Traders: INV-1015 dispatched while ₹3,68,160 overdue",
+   "severity": "medium",
+   "type": "dispatch_hold",
+   "action": "Dispatch-hold request",
+   "label": "Dispatch-hold request",
+   "kind": "protect",
+   "amount": 177000,
+   "days": 17,
+   "why": "Invoice INV-1015 (02-11-2026, ₹1,77,000) raised while INV-1005 were past due (oldest 17 days at the time).",
+   "subject": "Dispatch on hold - Delhi Electro Traders",
+   "body": "Dear Delhi Electro Traders,\n\nWe value your business. As invoices totalling ₹3,68,160 are past due (oldest 17 days), further dispatches are on hold until payment is received or a payment plan is agreed.\n\nPlease share your payment date so we can release the goods without delay.\n\nRegards,\nFinance Head, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "finance_head",
+   "root": "Goods kept moving to a customer with ₹3,68,160 overdue. Every new dispatch adds to the amount at risk",
+   "rule": "UC3.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Invoice INV-1015 · 02-11-2026 · ₹1,77,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1005 due 16-10-2026 · balance ₹3,68,160",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No exception approval recorded in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "dispatch documents dated after the overdue bills; no exception approval on file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Hold request logged; the warehouse acts on the decision",
+   "closure": "Overdue is paid, or an authorised exception (who and why) is recorded",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Record why dispatch was allowed",
+    "Block further dispatch until the oldest invoice is paid"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Overdue then",
+      "₹3,68,160"
+     ],
+     [
+      "Oldest",
+      "17 days"
+     ],
+     [
+      "New exposure",
+      "₹1,77,000"
+     ],
+     [
+      "Exception approval",
+      "None on file"
+     ],
+     [
+      "Dispatch value protected",
+      "₹1,77,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC2-2",
+   "uc": "UC2",
+   "party": "Delhi Electro Traders",
+   "title": "Delhi Electro Traders: Credit utilisation 90.9% of ₹6.00 L",
+   "severity": "medium",
+   "type": "credit_alert",
+   "action": "Credit-limit alert",
+   "label": "Credit-limit alert",
+   "kind": "protect",
+   "amount": 65160,
+   "days": 0,
+   "why": "Outstanding ₹5,45,160 against a ₹6,00,000 limit.",
+   "subject": "Account review - Delhi Electro Traders",
+   "body": "Dear Delhi Electro Traders,\n\nYour account with Saarthi Motors & Pumps Pvt Ltd currently stands at ₹5,45,160 against an agreed credit limit of ₹6,00,000.\nWe would be grateful if the overdue invoices could be cleared so supplies continue smoothly.\n\nRegards,\nCredit Control, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "credit_controller",
+   "root": "Utilisation has crossed the 80% warning level; one more order breaches the limit",
+   "rule": "UC2.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Contact credit limit ₹6,00,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1005 balance ₹3,68,160",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1015 balance ₹1,77,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "exposure computed from open invoices and open sales orders against the limit on the Zoho contact",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Credit hold flagged to sales; reviewed again in 7 days",
+   "closure": "Utilisation drops below 80% on the next sync, or a new limit is set in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Warn sales before the next order",
+    "Collect INV-1005 first"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Outstanding",
+      "₹5,45,160"
+     ],
+     [
+      "Open SO",
+      "₹0"
+     ],
+     [
+      "Limit",
+      "₹6,00,000"
+     ],
+     [
+      "Utilisation",
+      "90.9%"
+     ],
+     [
+      "Above warning level",
+      "₹65,160"
+     ],
+     [
+      "Exposure",
+      "₹5,45,160"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC7-1",
+   "uc": "UC7",
+   "party": "Bharat Copper Industries",
+   "title": "Bharat Copper Industries: BCI/2026/0520: billed 200 vs received 180",
+   "severity": "medium",
+   "type": "debit_note_request",
+   "action": "Debit-note request",
+   "label": "Debit-note request",
+   "kind": "saved",
+   "amount": 18408,
+   "days": 0,
+   "why": "Copper Winding Wire: 200 ordered, 180 received (PR-02), 200 billed — 20 units not received.",
+   "subject": "Credit note request - BCI/2026/0520",
+   "body": "Dear Bharat Copper Industries,\n\nInvoice BCI/2026/0520 (PO-5002) bills 200 units while we received 180.\nPlease issue a credit note for ₹18,408 (incl. GST). We will pay the matched amount.\n\nRegards,\nPurchase, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Bill exceeds what was received by ₹15,600 + GST",
+   "rule": "UC7.zoho",
+   "refs": "BCI/2026/0520",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PO-5002 · 01-10-2026 · 200 @ ₹780",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PR-02 · 180 received",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "BCI/2026/0520 · 200 @ ₹780",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "bill line, PO line and purchase receive compared item by item",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Matched value paid; credit note requested for the difference",
+   "closure": "A vendor credit or the missing goods receipt appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Pay only the matched value",
+    "Ask for a credit note for the difference"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "PO",
+      "PO-5002 · 200 @ ₹780"
+     ],
+     [
+      "Receive",
+      "PR-02 · 180"
+     ],
+     [
+      "Bill",
+      "BCI/2026/0520 · 200 @ ₹780"
+     ],
+     [
+      "Overbilling",
+      "₹18,408"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC7-3",
+   "uc": "UC7",
+   "party": "Colorcoat Paints",
+   "title": "Colorcoat Paints: CCP-3340 billed with no goods receipt (PO-5004)",
+   "severity": "medium",
+   "type": "debit_note_request",
+   "action": "Debit-note request",
+   "label": "Debit-note request",
+   "kind": "saved",
+   "amount": 15340,
+   "days": 0,
+   "why": "50 × Industrial Enamel Paint billed at ₹260; no purchase receive exists against PO-5004.",
+   "subject": "Delivery pending - PO-5004",
+   "body": "Dear Colorcoat Paints,\n\nWe have your invoice CCP-3340 against PO-5004, but no goods have been received yet.\nPlease share the dispatch details. Payment will follow receipt.\n\nRegards,\nPurchase, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Paying before receipt means paying for goods that may never arrive",
+   "rule": "UC7.zoho",
+   "refs": "CCP-3340",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PO-5004 · 25-10-2026 · 50 @ ₹260",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No purchase receive in Zoho Inventory",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "CCP-3340 · ₹15,340 · open",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "bill line, PO line and purchase receive compared item by item",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Matched value paid; credit note requested for the difference",
+   "closure": "A vendor credit or the missing goods receipt appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Hold payment",
+    "Stores confirms whether goods arrived",
+    "Record the receive or reject the bill"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "PO",
+      "PO-5004"
+     ],
+     [
+      "Ordered",
+      50
+     ],
+     [
+      "Received",
+      "0"
+     ],
+     [
+      "Billed",
+      50
+     ],
+     [
+      "Payment held",
+      "₹15,340"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC7-2",
+   "uc": "UC7",
+   "party": "Precision Bearings Ltd",
+   "title": "Precision Bearings Ltd: PBL-815: rate ₹49 vs PO ₹45",
+   "severity": "medium",
+   "type": "debit_note_request",
+   "action": "Debit-note request",
+   "label": "Debit-note request",
+   "kind": "saved",
+   "amount": 4720,
+   "days": 0,
+   "why": "Ball Bearing 6203: PO PO-5003 at ₹45, billed at ₹49 on 1000 units.",
+   "subject": "Credit note request - PBL-815",
+   "body": "Dear Precision Bearings Ltd,\n\nInvoice PBL-815 (PO-5003) bills Ball Bearing 6203 at ₹49 against the PO rate of ₹45.\nPlease issue a credit note for ₹4,720 (incl. GST). We will pay the matched amount.\n\nRegards,\nPurchase, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_payable",
+   "root": "Bill exceeds what was agreed by ₹4,000 + GST",
+   "rule": "UC7.zoho",
+   "refs": "PBL-815",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PO-5003 · 10-10-2026 · 1000 @ ₹45",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PR-03 · 1000 received",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PBL-815 · 1000 @ ₹49",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "bill line, PO line and purchase receive compared item by item",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Matched value paid; credit note requested for the difference",
+   "closure": "A vendor credit or the missing goods receipt appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Pay only the matched value",
+    "Ask for a credit note for the difference"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "PO",
+      "PO-5003 · 1000 @ ₹45"
+     ],
+     [
+      "Receive",
+      "PR-03 · 1000"
+     ],
+     [
+      "Bill",
+      "PBL-815 · 1000 @ ₹49"
+     ],
+     [
+      "Overbilling",
+      "₹4,720"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC8-4",
+   "uc": "UC8",
+   "party": "Saurashtra Irrigation Co",
+   "title": "Saurashtra Irrigation Co: INV-1020: CGST+SGST charged on an inter-state sale",
+   "severity": "medium",
+   "type": "invoice_correction",
+   "action": "Invoice correction",
+   "label": "Invoice correction",
+   "kind": "cash",
+   "amount": 59000,
+   "days": 0,
+   "why": "Customer in Gujarat (GSTIN 24ZZZCZ0007Z1Z0), place of supply set to Haryana, tax CGST9+SGST9 ₹9,000.",
+   "subject": "INV-1020 to be re-issued",
+   "body": "Dear Saurashtra Irrigation Co,\n\nInvoice INV-1020 was raised with CGST and SGST in error. We are cancelling it and issuing a fresh invoice with IGST so you can claim the credit.\nPlease hold payment on INV-1020 until you receive the replacement.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accountant",
+   "root": "Goods going to Gujarat are inter-state: IGST is due. Wrong tax head means the customer cannot take credit and we pay IGST again",
+   "rule": "UC8.zoho",
+   "refs": "",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1020 · place_of_supply HR · tax_specification intra",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "GST data",
+     "result": "Customer GSTIN 24ZZZCZ0007Z1Z0 → state code 24 (Gujarat)",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoice compared with its sales order, the price list and the customer master",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Corrected invoice or credit note prepared for the accountant",
+   "closure": "A credit note or revised invoice appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Cancel INV-1020 with a credit note",
+    "Re-issue with place of supply Gujarat and IGST 18%"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Customer state",
+      "Gujarat"
+     ],
+     [
+      "Place of supply",
+      "Haryana"
+     ],
+     [
+      "Tax charged",
+      "CGST9+SGST9"
+     ],
+     [
+      "Tax at risk",
+      "₹9,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC8-3",
+   "uc": "UC8",
+   "party": "Deccan Motors & Controls",
+   "title": "Deccan Motors & Controls: INV-1019 has no customer PO reference",
+   "severity": "medium",
+   "type": "invoice_correction",
+   "action": "Invoice correction",
+   "label": "Invoice correction",
+   "kind": "cash",
+   "amount": 49560,
+   "days": 0,
+   "why": "₹49,560 invoice dated 14-11-2026 with the reference field empty.",
+   "subject": "PO number for invoice INV-1019",
+   "body": "Dear Deccan Motors & Controls,\n\nCould you share your purchase order number for invoice INV-1019 dated 14-11-2026 (₹49,560)? We will update the invoice so it clears your approval quickly.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accountant",
+   "root": "Business customers match invoices to their PO; without it payment stalls in their approval queue",
+   "rule": "UC8.zoho",
+   "refs": "",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Not available",
+     "result": "INV-1019: reference_number is empty",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Other invoices to this customer carry DMC/PO numbers",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoice compared with its sales order, the price list and the customer master",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Corrected invoice or credit note prepared for the accountant",
+   "closure": "A credit note or revised invoice appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Get the PO number from the customer",
+    "Update the invoice reference"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoice",
+      "INV-1019"
+     ],
+     [
+      "Reference",
+      "Blank"
+     ],
+     [
+      "Amount",
+      "₹49,560"
+     ],
+     [
+      "Payment delay avoided",
+      "₹49,560"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC8-5",
+   "uc": "UC8",
+   "party": "Malwa Pump House",
+   "title": "Invalid GSTIN on Malwa Pump House: 03ZZZCZ0009Z1ZA",
+   "severity": "medium",
+   "type": "invoice_correction",
+   "action": "Invoice correction",
+   "label": "Invoice correction",
+   "kind": "cash",
+   "amount": 24780,
+   "days": 0,
+   "why": "The check digit fails, so INV-1021 will not reach the customer's GSTR-2B.",
+   "subject": "GSTIN confirmation needed",
+   "body": "Dear Malwa Pump House,\n\nThe GSTIN we hold for you (03ZZZCZ0009Z1ZA) does not validate. Please send a copy of your GST registration certificate so we can correct invoice INV-1021 and you can claim the credit.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accountant",
+   "root": "The customer cannot claim ITC and will hold payment; e-invoice/e-way bill generation fails",
+   "rule": "UC8.zoho",
+   "refs": "",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Not available",
+     "result": "Check digit for 03ZZZCZ0009Z1Z should not be A",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1021 · ₹24,780",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoice compared with its sales order, the price list and the customer master",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Corrected invoice or credit note prepared for the accountant",
+   "closure": "A credit note or revised invoice appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Get the GST certificate from the customer",
+    "Fix the contact GSTIN, then amend the invoice"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "GSTIN",
+      "03ZZZCZ0009Z1ZA"
+     ],
+     [
+      "State",
+      "Punjab"
+     ],
+     [
+      "Invoices",
+      "INV-1021"
+     ],
+     [
+      "Invoice value protected",
+      "₹24,780"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC8-2",
+   "uc": "UC8",
+   "party": "Delhi Electro Traders",
+   "title": "Delhi Electro Traders: INV-1018 billed ₹3,900 vs price list ₹4,200",
+   "severity": "medium",
+   "type": "invoice_correction",
+   "action": "Invoice correction",
+   "label": "Invoice correction",
+   "kind": "cash",
+   "amount": 10620,
+   "days": 0,
+   "why": "30 × 0.5 HP Single-Phase Motor at ₹3,900; Dealer Standard 2026 says ₹4,200. No discount approval on file.",
+   "subject": "INV-1018 price difference",
+   "body": "Dear Delhi Electro Traders,\n\nInvoice INV-1018 was raised at ₹3,900 per unit against our list price of ₹4,200 for the 0.5 HP motor.\nUnless a special price was agreed, we will raise a supplementary invoice for ₹10,620.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accountant",
+   "root": "Revenue short-billed by ₹10,620 incl. GST, and the invoice is already paid",
+   "rule": "UC8.zoho",
+   "refs": "",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Price list Dealer Standard 2026 · 0.5 HP motor ₹4,200",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1018 · 12-10-2026 · 30 @ ₹3,900 · paid by RCPT-008",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No discount approval recorded",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoice compared with its sales order, the price list and the customer master",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Corrected invoice or credit note prepared for the accountant",
+   "closure": "A credit note or revised invoice appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Sales confirms whether a discount was approved",
+    "If not, raise a supplementary invoice"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Price list",
+      "₹4,200"
+     ],
+     [
+      "Billed",
+      "₹3,900"
+     ],
+     [
+      "Qty",
+      30
+     ],
+     [
+      "Revenue to recover",
+      "₹10,620"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC8-1",
+   "uc": "UC8",
+   "party": "Deccan Motors & Controls",
+   "title": "Deccan Motors & Controls: INV-1017 billed at ₹8,200 vs SO ₹7,800",
+   "severity": "medium",
+   "type": "invoice_correction",
+   "action": "Invoice correction",
+   "label": "Invoice correction",
+   "kind": "cash",
+   "amount": 9440,
+   "days": 0,
+   "why": "20 × 1 HP Three-Phase Motor: sales order SO-2002 agreed ₹7,800, invoice charged ₹8,200.",
+   "subject": "INV-1017 rate correction",
+   "body": "Dear Deccan Motors & Controls,\n\nInvoice INV-1017 charged ₹8,200 per motor against the ₹7,800 agreed in your PO DMC/PO/0902.\nWe are issuing a credit note for ₹9,440. Please pay the corrected balance.\n\nRegards,\nAccounts, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accountant",
+   "root": "The customer will short-pay or dispute ₹9,440 (incl. IGST)",
+   "rule": "UC8.zoho",
+   "refs": "",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "SO-2002 · 01-11-2026 · 20 @ ₹7,800 · DMC/PO/0902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1017 · 10-11-2026 · 20 @ ₹8,200 · linked to SO-2002",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoice compared with its sales order, the price list and the customer master",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Corrected invoice or credit note prepared for the accountant",
+   "closure": "A credit note or revised invoice appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Confirm the agreed rate with sales",
+    "Issue a credit note or get the customer to accept the new rate"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "SO",
+      "SO-2002 @ ₹7,800"
+     ],
+     [
+      "Invoice",
+      "INV-1017 @ ₹8,200"
+     ],
+     [
+      "Qty",
+      20
+     ],
+     [
+      "Dispute avoided",
+      "₹9,440"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-2",
+   "uc": "UC6",
+   "party": "Bharat Copper Industries",
+   "title": "Bharat Copper Industries: BCI/2026/0502 not in GSTR-2B — ITC ₹16,848 on hold",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "Supplier GST follow-up",
+   "label": "Supplier GST follow-up",
+   "kind": "saved",
+   "amount": 16848,
+   "days": 0,
+   "why": "Booked 08-10-2026 for ₹1,10,448; the supplier has not reported it in GSTR-1 for October.",
+   "subject": "Invoice BCI/2026/0502 missing in your GSTR-1",
+   "body": "Dear Bharat Copper Industries,\n\nYour invoice BCI/2026/0502 dated 08-10-2026 for ₹1,10,448 does not appear in our GSTR-2B for October 2026.\nPlease report it in your next GSTR-1 so we can claim the credit. Payment of the tax portion is on hold until then.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "tax_manager",
+   "root": "ITC can only be claimed if the invoice appears in GSTR-2B (s.16(2)(aa))",
+   "rule": "UC6.zoho",
+   "refs": "BCI/2026/0502",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Zoho bill BCI/2026/0502 · 09ZZZCZ0012Z1ZV · ₹1,10,448",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No matching line in GSTR-2B Oct-2026",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Ask the supplier to file it in GSTR-1",
+    "Hold payment of the GST portion until it appears"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Bill",
+      "BCI/2026/0502"
+     ],
+     [
+      "Value",
+      "₹1,10,448"
+     ],
+     [
+      "ITC",
+      "₹16,848"
+     ],
+     [
+      "2B",
+      "Missing"
+     ],
+     [
+      "ITC protected",
+      "₹16,848"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-4",
+   "uc": "UC6",
+   "party": "Haryana Canteen Services",
+   "title": "Haryana Canteen Services: Blocked credit s.17(5) — canteen bills HCS-05 to HCS-10",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "GST return task",
+   "label": "GST return task",
+   "kind": "saved",
+   "amount": 6000,
+   "days": 0,
+   "why": "Staff food & beverage bills. GSTR-2B shows ITC ₹1,000 as available on HCS-10, but s.17(5)(b) blocks it.",
+   "subject": "Canteen ITC - keep out of 3B",
+   "body": "Hi,\n\nHaryana Canteen Services bills HCS-05 to HCS-10 are staff food (s.17(5)(b)). GSTR-2B shows ITC as available, but it must not be claimed.\nPlease mark them Ineligible in Zoho and exclude from GSTR-3B.\n\nFlowIQ",
+   "owner": "tax_manager",
+   "root": "2B marks it available because the supplier filed correctly; eligibility is our call. Claiming it means reversal with interest later",
+   "rule": "UC6.zoho",
+   "refs": "HCS-10",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "GST data",
+     "result": "2B: HCS-10 · ITC ₹1,000 · availability Yes",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-05 · 05-05-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-06 · 05-06-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-07 · 05-07-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-08 · 05-08-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-09 · 05-09-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-10 · 05-10-2026 · ITC ₹1,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "Confirm ITC eligibility = Ineligible 17(5) on each bill in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Set ITC eligibility to Ineligible – 17(5) on all six bills",
+    "Exclude from GSTR-3B Table 4(A)"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Bills",
+      6
+     ],
+     [
+      "ITC blocked",
+      "₹6,000"
+     ],
+     [
+      "2B says",
+      "Available"
+     ],
+     [
+      "ITC kept out of 3B",
+      "₹6,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-6",
+   "uc": "UC6",
+   "party": "Bharat Copper Industries",
+   "title": "Bharat Copper Industries: BCI/2026/0533 in GSTR-2B but not booked in Zoho",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "Supplier GST follow-up",
+   "label": "Supplier GST follow-up",
+   "kind": "saved",
+   "amount": 5400,
+   "days": 0,
+   "why": "Supplier reported ₹35,400 (ITC ₹5,400); no bill in Zoho.",
+   "subject": "Invoice BCI/2026/0533 - please send a copy",
+   "body": "Dear Bharat Copper Industries,\n\nInvoice BCI/2026/0533 for ₹35,400 appears in our GSTR-2B but we have no copy on record.\nPlease send the invoice and delivery proof.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "tax_manager",
+   "root": "Either the goods came and the bill was never entered (ITC lost) or it is not ours (dispute it)",
+   "rule": "UC6.zoho",
+   "refs": "",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "GST data",
+     "result": "2B: BCI/2026/0533 · 09ZZZCZ0012Z1ZV · ₹35,400",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Not available",
+     "result": "No Zoho bill or purchase receive with this number",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Ask stores whether the goods arrived",
+    "Book the bill or dispute it with the supplier"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoice",
+      "BCI/2026/0533"
+     ],
+     [
+      "Value",
+      "₹35,400"
+     ],
+     [
+      "ITC",
+      "₹5,400"
+     ],
+     [
+      "ITC recoverable",
+      "₹5,400"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-1",
+   "uc": "UC6",
+   "party": "Ambala Packaging Works",
+   "title": "Ambala Packaging Works: APW-240: supplier reported a wrong GSTIN",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "Supplier GST follow-up",
+   "label": "Supplier GST follow-up",
+   "kind": "saved",
+   "amount": 2280,
+   "days": 0,
+   "why": "2B shows GSTIN 06ZZZPZ0015Z1Z9; our vendor master has 06ZZZPZ0015Z1Z7. The 2B GSTIN fails the check digit.",
+   "subject": "GSTIN error on invoice APW-240",
+   "body": "Dear Ambala Packaging Works,\n\nInvoice APW-240 appears in our GSTR-2B under GSTIN 06ZZZPZ0015Z1Z9, but your registered GSTIN is 06ZZZPZ0015Z1Z7.\nPlease amend it in your next GSTR-1.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "tax_manager",
+   "root": "ITC follows the GSTIN on the return; a mismatch will be questioned in scrutiny",
+   "rule": "UC6.zoho",
+   "refs": "APW-240",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "GST data",
+     "result": "2B: APW-240 · 06ZZZPZ0015Z1Z9 · ITC ₹2,280",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Zoho bill APW-240 · 06ZZZPZ0015Z1Z7",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Ask the supplier to amend GSTR-1",
+    "Claim after the amendment shows in 2B"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "2B GSTIN",
+      "06ZZZPZ0015Z1Z9"
+     ],
+     [
+      "Books GSTIN",
+      "06ZZZPZ0015Z1Z7"
+     ],
+     [
+      "ITC",
+      "₹2,280"
+     ],
+     [
+      "ITC protected",
+      "₹2,280"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-3",
+   "uc": "UC6",
+   "party": "Colorcoat Paints",
+   "title": "Colorcoat Paints: CCP-3321: books ₹70,800 vs 2B ₹59,000",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "Supplier GST follow-up",
+   "label": "Supplier GST follow-up",
+   "kind": "saved",
+   "amount": 1800,
+   "days": 0,
+   "why": "ITC in books ₹10,800, in 2B ₹9,000 — ₹1,800 more than the supplier reported.",
+   "subject": "Amount difference on invoice CCP-3321",
+   "body": "Dear Colorcoat Paints,\n\nInvoice CCP-3321 is ₹70,800 in our books but ₹59,000 in your GSTR-1.\nPlease amend the return or issue a credit note for the difference.\n\nRegards,\nAccounts Payable, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "tax_manager",
+   "root": "Only the 2B amount can be claimed; the excess must wait for an amendment or be reversed",
+   "rule": "UC6.zoho",
+   "refs": "CCP-3321",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Zoho bill CCP-3321 · ₹70,800 · ITC ₹10,800",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "GST data",
+     "result": "2B: CCP-3321 · ₹59,000 · ITC ₹9,000",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Claim only the 2B amount",
+    "Ask the supplier to amend or send a credit note"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Books",
+      "₹70,800"
+     ],
+     [
+      "2B",
+      "₹59,000"
+     ],
+     [
+      "ITC gap",
+      "₹1,800"
+     ],
+     [
+      "Excess claim avoided",
+      "₹1,800"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC6-5",
+   "uc": "UC6",
+   "party": "Rajputana Roadways",
+   "title": "Rajputana Roadways: RR-88 under reverse charge — pay ₹325 in cash first",
+   "severity": "medium",
+   "type": "gst_vendor_followup",
+   "action": "GST return task",
+   "label": "GST return task",
+   "kind": "saved",
+   "amount": 325,
+   "days": 0,
+   "why": "Goods transport (GTA) — tax ₹325 is payable by us under RCM, then claimable as ITC.",
+   "subject": "RCM on RR-88",
+   "body": "Hi,\n\nRR-88 from Rajputana Roadways is under reverse charge. Pay ₹325 in cash in GSTR-3B 3.1(d) and claim it in 4(A)(3).\n\nFlowIQ",
+   "owner": "tax_manager",
+   "root": "RCM tax must be paid in cash in GSTR-3B 3.1(d) before the credit is taken",
+   "rule": "UC6.zoho",
+   "refs": "RR-88",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "GST data",
+     "result": "2B: RR-88 · reverse charge Y · ₹325",
+     "source": "GSTR-2B"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Zoho bill RR-88 · reverse charge applied",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "matched by GSTIN and normalised invoice number against the October 2B file",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Supplier asked to correct GSTR-1; ITC held until it shows",
+   "closure": "The invoice appears correctly in the next GSTR-2B",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Report in 3B table 3.1(d)",
+    "Claim in 4(A)(3) after payment"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Bill",
+      "RR-88"
+     ],
+     [
+      "Taxable",
+      "₹6,500"
+     ],
+     [
+      "RCM tax",
+      "₹325"
+     ],
+     [
+      "Interest avoided",
+      "Correct 3B"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC17-1",
+   "uc": "UC17",
+   "party": "Haryana Canteen Services",
+   "title": "Haryana Canteen Services: No TDS on 6 canteen bills — ₹1,20,000 crossed the s.194C limit",
+   "severity": "medium",
+   "type": "tds_correction",
+   "action": "TDS correction task",
+   "label": "TDS correction task",
+   "kind": "protect",
+   "amount": 36000,
+   "days": 0,
+   "why": "HCS-05, HCS-06, HCS-07, HCS-08, HCS-09, HCS-10: catering is a work contract under s.194C. The year's total of ₹1,20,000 (before GST) is above Rs 1,00,000, so TDS at 2% applies to all of it. No TDS is booked on any bill.",
+   "subject": "TDS not deducted - Haryana Canteen Services",
+   "body": "Hi,\n\nCanteen bills HCS-05 to HCS-10 total ₹1,20,000 before GST this year. Catering is a work contract under s.194C and the Rs 1,00,000 yearly limit is crossed, so TDS at 2% (₹2,400) should have been deducted.\nPlease deposit it with interest, file a correction statement and enable TDS on this vendor in Zoho.\n\nFlowIQ",
+   "owner": "tax_manager",
+   "root": "TDS of ₹2,400 was not deducted. Until it is paid with interest, 30% of the expense (₹36,000) is disallowed under s.40(a)(ia)",
+   "rule": "UC17.zoho",
+   "refs": "HCS-05#tds, HCS-06#tds, HCS-07#tds, HCS-08#tds, HCS-09#tds, HCS-10#tds",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-05 · 05-05-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-06 · 05-06-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-07 · 05-07-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-08 · 05-08-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-09 · 05-09-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-10 · 05-10-2026 · ₹20,000 + GST · TDS Rs 0",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No TDS challan or TDS ledger entry in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "yearly total per contractor against the s.194C limits; TDS total on every bill is zero",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Accountant deducts / deposits with interest and files a correction",
+   "closure": "TDS deducted and challan deposited, visible in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Deduct TDS from the next canteen payment or pay it ourselves",
+    "Deposit with interest and file a correction statement",
+    "Switch on TDS for this vendor in Zoho"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Contractor",
+      "Haryana Canteen Services"
+     ],
+     [
+      "PAN type",
+      "Company"
+     ],
+     [
+      "Rate",
+      "2%"
+     ],
+     [
+      "TDS short",
+      "₹2,400"
+     ],
+     [
+      "TDS to deposit",
+      "₹2,400"
+     ],
+     [
+      "Interest so far (est.)",
+      "₹132"
+     ],
+     [
+      "Disallowance avoided",
+      "₹36,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC18-1",
+   "uc": "UC18",
+   "party": "Ambala Packaging Works",
+   "title": "Ambala Packaging Works: APW-219 paid on day 50 — MSME Small limit 15 days",
+   "severity": "medium",
+   "type": "msme_dues",
+   "action": "MSME payment",
+   "label": "MSME payment",
+   "kind": "protect",
+   "amount": 42560,
+   "days": 15,
+   "why": "Bill dated 01-07-2026 on Net 15 terms, paid 20-08-2026: 35 days past the MSMED Act limit.",
+   "subject": "MSME payment delay - APW-219",
+   "body": "Hi,\n\nAPW-219 (₹42,560) to Ambala Packaging Works, an MSME (Small), was paid on day 50 against a 15-day limit.\nPlease provide MSMED Act interest of about ₹797 and keep MSME bills inside the limit.\n\nFlowIQ",
+   "owner": "accounts_payable",
+   "root": "Interest at 3x the RBI bank rate, compounded monthly, is owed for 35 days and the supplier already charged ₹1,180. Paid within the year, so the s.43B(h) deduction is not lost",
+   "rule": "UC18.zoho",
+   "refs": "APW-219",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "APW-219 · 01-07-2026 · due 16-07-2026 · ₹42,560",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-007 · 20-08-2026 · ₹42,560",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Vendor master: MSME Small, Net 15",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "EXP-SLP-01 · ₹1,180 · Late payment charges APW-219",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "MSME status from the vendor master; limit from the agreed credit terms",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Bill added to the next payment run; interest provided",
+   "closure": "Payment to the MSME supplier appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Put MSME vendors on a payment run inside their limit",
+    "Provide the MSMED interest and disclose it in the accounts"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "MSME",
+      "Small"
+     ],
+     [
+      "Limit",
+      "15 days"
+     ],
+     [
+      "Paid on day",
+      50
+     ],
+     [
+      "Late by",
+      "35 days"
+     ],
+     [
+      "MSMED interest (est., 19.5%)",
+      "₹797"
+     ],
+     [
+      "Supplier charges paid",
+      "₹1,180"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC22-2",
+   "uc": "UC22",
+   "party": "Local Scrap Dealer",
+   "title": "Local Scrap Dealer: no GSTIN, PAN or email — paid ₹4,000 in cash",
+   "severity": "medium",
+   "type": "vendor_kyc",
+   "action": "Vendor KYC check",
+   "label": "Vendor KYC check",
+   "kind": "protect",
+   "amount": 4000,
+   "days": 0,
+   "why": "The vendor master has no GSTIN, no PAN and no email; only a mobile number. VPAY-008 Cash ₹4,000.",
+   "subject": "KYC needed - Local Scrap Dealer",
+   "body": "Hi,\n\nLocal Scrap Dealer has no GSTIN, PAN or email in Zoho and was paid ₹4,000. Please collect PAN and address proof before any further payment.\n\nFlowIQ",
+   "owner": "accounts_payable",
+   "root": "A supplier with no identity on file cannot be verified and is the usual route for fictitious vendors. Payments above Rs 10,000 also need a PAN for TDS",
+   "rule": "UC22.zoho",
+   "refs": "LSD#kyc",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Not available",
+     "result": "Contact: gst_no blank, pan_no blank, email blank",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-008 · 01-09-2026 · Cash · ₹4,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "vendor masters compared on GSTIN, PAN, mobile and email",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "KYC requested; vendor blocked until it arrives",
+   "closure": "GSTIN / PAN recorded on the vendor, or the master merged / blocked",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Collect PAN and address proof",
+    "Block new payments until KYC is on file"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "GSTIN",
+      "Missing"
+     ],
+     [
+      "PAN",
+      "Missing"
+     ],
+     [
+      "Email",
+      "Missing"
+     ],
+     [
+      "Paid",
+      "₹4,000"
+     ],
+     [
+      "Payments verified",
+      "₹4,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC33-1",
+   "uc": "UC33",
+   "party": "Haryana Canteen Services",
+   "title": "Haryana Canteen Services: 1 month not booked (2026-11)",
+   "severity": "medium",
+   "type": "accrual_journal",
+   "action": "Accrual journal (proposed)",
+   "label": "Accrual journal (proposed)",
+   "kind": "protect",
+   "amount": 20000,
+   "days": 0,
+   "why": "Bills every month from 2026-05 to 2026-10; nothing for 2026-11 as of 08-12-2026.",
+   "subject": "Accrual for Haryana Canteen Services",
+   "body": "Hi,\n\nNo Haryana Canteen Services bill is booked for 2026-11. Please post an accrual of ₹20,000 (before GST) and reverse it when the bill arrives.\n\nFlowIQ",
+   "owner": "accountant",
+   "root": "November profit is overstated by about ₹20,000 until the cost is accrued. The service month is taken from the bill date (no narration in Zoho)",
+   "rule": "UC33.zoho",
+   "refs": "HCS#2026-11",
+   "sla": 3,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-05 · 05-05-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-06 · 05-06-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-07 · 05-07-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-08 · 05-08-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-09 · 05-09-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "HCS-10 · 05-10-2026 · ₹20,000 + GST",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No bill for 2026-11",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "monthly pattern of the supplier bills in Zoho",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Proposed journal sent to the accountant for approval",
+   "closure": "The accrual or the supplier bill appears in Zoho",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Proposed journal: Staff Welfare Dr ₹20,000 / Provision for expenses Cr",
+    "Reverse when the bill arrives"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Months billed",
+      6
+     ],
+     [
+      "Missing",
+      "2026-11"
+     ],
+     [
+      "Monthly average",
+      "₹20,000"
+     ],
+     [
+      "Accrual (before GST)",
+      "₹20,000"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC1-5",
+   "uc": "UC1",
+   "party": "Kurukshetra Cold Storage",
+   "title": "Kurukshetra Cold Storage: ₹47,200 overdue · reminder level 3",
+   "severity": "low",
+   "type": "reminder",
+   "action": "Customer reminder",
+   "label": "Customer reminder",
+   "kind": "cash",
+   "amount": 47200,
+   "days": 34,
+   "why": "1 invoice past due, oldest 34 days (INV-1007). Level 3 wording from the playbook.",
+   "subject": "Escalation - ₹47,200 overdue, payment date required",
+   "body": "Dear Kurukshetra Cold Storage,\n\nInvoices totalling ₹47,200 are now 34 days overdue:\n  INV-1007 dated 20-10-2026 · ₹47,200 · 34 days overdue\n\nWe request a firm payment date in writing within 3 working days. Further supplies may be reviewed until this is settled.\n\nRegards,\nFinance Head, Saarthi Motors & Pumps Pvt Ltd",
+   "owner": "accounts_receivable",
+   "root": "Overdue by up to 34 days against 15-day terms. No unapplied receipt left after applying RCPT-007 or open credit note explains the gap (CN-01 is already applied)",
+   "rule": "UC1.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "INV-1007 · 20-10-2026 · total ₹59,000 · balance ₹47,200 · due 04-11-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Receipts checked: RCPT-007",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "CN-01 ₹11,800 applied to INV-1007",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "invoices are past terms and no unapplied receipt or credit note explains the gap",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Reminder sent and logged; a follow-up is drafted after 7 days if nothing arrives",
+   "closure": "A receipt from the customer appears in Zoho against these invoices",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Send the reminder by email and WhatsApp",
+    "Finance head calls the customer within 2 days",
+    "Match the next Zoho receipt to this action"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Invoices",
+      "INV-1007"
+     ],
+     [
+      "Oldest",
+      "34 days"
+     ],
+     [
+      "Terms",
+      "Net 15"
+     ],
+     [
+      "Level",
+      "L3"
+     ],
+     [
+      "Cash expected in 7 days",
+      "₹47,200"
+     ],
+     [
+      "Interest cost avoided / month",
+      "₹472"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC5-2",
+   "uc": "UC5",
+   "party": "Penalties & interest",
+   "title": "Penalties & interest: ₹7,930 paid in avoidable penalties",
+   "severity": "low",
+   "type": "penalty_flag",
+   "action": "Internal payment note",
+   "label": "Internal payment note",
+   "kind": "cash",
+   "amount": 7930,
+   "days": 0,
+   "why": "EXP-GSTLF-01 ₹2,000 (GST Late Fee) · EXP-SLP-01 ₹1,180 (Supplier Late Payment Charges) · EXP-INT-01 ₹4,750 (Interest on Delayed Payment)",
+   "subject": "Penalties booked this year",
+   "body": "Hi,\n\nPenalties booked so far: GST Late Fee ₹2,000, Supplier Late Payment Charges ₹1,180, Interest on Delayed Payment ₹4,750 — total ₹7,930.\nPlease add these due dates to the compliance calendar.\n\nFlowIQ",
+   "owner": "accounts_payable",
+   "root": "Statutory late fees and supplier charges are pure cost and point at a payment calendar that is slipping",
+   "rule": "UC5.zoho",
+   "refs": "",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "EXP-GSTLF-01 · 20-08-2026 · ₹2,000 · GST late fee GSTR-3B July",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "EXP-SLP-01 · 25-08-2026 · ₹1,180 · Late payment charges APW-219",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "EXP-INT-01 · 30-09-2026 · ₹4,750 · Interest on delayed payment",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "payment date against the bill due date in Zoho; no discount recorded",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment calendar note to the accounts team",
+   "closure": "Next payments to this supplier are made on the due date",
+   "automation": "Needs a person to finish",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Add GSTR-3B and supplier due dates to the compliance calendar",
+    "Finance head reviews the calendar monthly"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Statutory",
+      "₹2,000"
+     ],
+     [
+      "Supplier",
+      "₹5,930"
+     ],
+     [
+      "Count",
+      3
+     ],
+     [
+      "Avoidable next year",
+      "₹7,930"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC5-1",
+   "uc": "UC5",
+   "party": "Precision Bearings Ltd",
+   "title": "Precision Bearings Ltd: PBL-802 paid 56 days early",
+   "severity": "low",
+   "type": "penalty_flag",
+   "action": "Internal payment note",
+   "label": "Internal payment note",
+   "kind": "cash",
+   "amount": 1955,
+   "days": 56,
+   "why": "₹1,06,200 paid on 05-09-2026 against a due date of 31-10-2026 (Net 60).",
+   "subject": "Paid early - PBL-802",
+   "body": "Hi,\n\nPBL-802 (₹1,06,200) was paid on 05-09-2026, 56 days before its due date 31-10-2026.\nPlease schedule Precision Bearings Ltd payments on the due date unless a discount is agreed.\n\nFlowIQ",
+   "owner": "accounts_payable",
+   "root": "Paying 56 days early gave away free credit worth about ₹1,955 at 12% a year, with no discount recorded",
+   "rule": "UC5.zoho",
+   "refs": "",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "PBL-802 · 01-09-2026 · due 31-10-2026 · ₹1,06,200",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "VPAY-009 · 05-09-2026 · ₹1,06,200",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "No early-payment discount on the bill",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "payment date against the bill due date in Zoho; no discount recorded",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Payment calendar note to the accounts team",
+   "closure": "Next payments to this supplier are made on the due date",
+   "automation": "Fully automated after approval",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Pay on the due date by default",
+    "A person decides whether to ask for an early-payment discount"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Bill",
+      "PBL-802"
+     ],
+     [
+      "Due",
+      "31-10-2026"
+     ],
+     [
+      "Paid",
+      "05-09-2026"
+     ],
+     [
+      "Early by",
+      "56 days"
+     ],
+     [
+      "Interest given away",
+      "₹1,955"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC19-1",
+   "uc": "UC19",
+   "party": "Payment run 09-12 to 23-12",
+   "title": "Payment run 09-12 to 23-12: Pay ₹2,83,200 to 2 suppliers; hold 5 bills",
+   "severity": "high",
+   "type": "payment_run_approval",
+   "action": "Payment run proposal",
+   "label": "Payment run proposal",
+   "kind": "protect",
+   "amount": 283200,
+   "days": 0,
+   "why": "SSR-1190 Pay ₹2,12,400 · PBL-778 Hold · BCI/2026/451 Hold · BCI/2026/0502 Adjust advance · CCP-3321 Pay ₹70,800 · BCI/2026/0520 Hold · CCP-3340 Hold · PBL-815 Hold",
+   "subject": "Payment run for approval",
+   "body": "Hi,\n\nProposed payments 09-12 to 23-12:\n  SSR-1190        Shree Steel Rollers        Pay             ₹2,12,400\n  PBL-778         Precision Bearing Co.      Hold            \n  BCI/2026/451    Bharat Copper Industries   Hold            \n  BCI/2026/0502   Bharat Copper Industries   Adjust advance  \n  CCP-3321        Colorcoat Paints           Pay             ₹70,800\n  BCI/2026/0520   Bharat Copper Industries   Hold            \n  CCP-3340        Colorcoat Paints           Hold            \n  PBL-815         Precision Bearings Ltd     Hold            \n\nTotal to pay: ₹2,83,200.\n\nFlowIQ",
+   "owner": "finance_head",
+   "root": "MSME dues first, then overdue bills. 5 bills are held by open findings and the BCI advance is used before any cash goes out",
+   "rule": "UC19.zoho",
+   "refs": "",
+   "sla": 2,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "SSR-1190 · Shree Steel Rollers · ₹2,12,400 · Pay ₹2,12,400 — MSME Micro - first",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "PBL-778 · Precision Bearing Co. · ₹53,100 · Hold — Open finding UC22-1",
+     "source": "Missing"
+    },
+    {
+     "check": "Not available",
+     "result": "BCI/2026/451 · Bharat Copper Industries · ₹1,84,080 · Hold — Open finding UC4-1",
+     "source": "Missing"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "BCI/2026/0502 · Bharat Copper Industries · ₹1,10,448 · Adjust advance — VPAY-012 advance of ₹1,10,448 set against it",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "CCP-3321 · Colorcoat Paints · ₹70,800 · Pay ₹70,800 — Overdue since 09-11-2026",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "BCI/2026/0520 · Bharat Copper Industries · ₹1,84,080 · Hold — Open finding UC7-1",
+     "source": "Missing"
+    },
+    {
+     "check": "Not available",
+     "result": "CCP-3340 · Colorcoat Paints · ₹15,340 · Hold — Open finding UC7-3",
+     "source": "Missing"
+    },
+    {
+     "check": "Not available",
+     "result": "PBL-815 · Precision Bearings Ltd · ₹57,820 · Hold — Open finding UC7-2",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "yashrana6dece@gmail.com · 7678113802",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "open bills in Zoho less holds from the other checks; not added to totals: a proposal for approval, not money at stake",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Finance head approves the list; accounts pays from the bank",
+   "closure": "Payments matching the list appear in Zoho",
+   "automation": "Needs a person to finish",
+   "contact": {
+    "email": "yashrana6dece@gmail.com",
+    "phone": "7678113802"
+   },
+   "steps": [
+    "Finance head approves the list",
+    "Accounts pays from HDFC; FlowIQ never pays"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "To pay",
+      "₹2,83,200"
+     ],
+     [
+      "Held",
+      "₹4,94,420"
+     ],
+     [
+      "Cash and bank",
+      "₹26,39,122"
+     ],
+     [
+      "Cash out this run",
+      "₹2,83,200"
+     ],
+     [
+      "Held for review",
+      "₹4,94,420"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC13-1",
+   "uc": "UC13",
+   "party": "Supplier scorecard",
+   "title": "Supplier scorecard: 4 suppliers scored — 1 below 60",
+   "severity": "medium",
+   "type": "supplier_review",
+   "action": "Supplier review",
+   "label": "Supplier review",
+   "kind": "protect",
+   "amount": 0,
+   "days": 0,
+   "why": "Shree Steel Rollers 100 · Bharat Copper Industries 93 · Precision Bearings Ltd 85 · Colorcoat Paints 33. Quality and on-time delivery are left out: Zoho has no PO due dates or QC register.",
+   "subject": "Supplier scorecard",
+   "body": "Hi,\n\nScores this run: Shree Steel Rollers 100, Bharat Copper Industries 93, Precision Bearings Ltd 85, Colorcoat Paints 33.\nColorcoat Paints below 60 - please arrange a review.\n\nFlowIQ",
+   "owner": "purchase_head",
+   "root": "Colorcoat Paints: 0% received after 44 days, price 0.0%",
+   "rule": "UC13.zoho",
+   "refs": "",
+   "sla": 14,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Shree Steel Rollers · PO-5001 · fill 100% · price 0.0% · score 100",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Bharat Copper Industries · PO-5002 · fill 90% · price 0.0% · score 93",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Precision Bearings Ltd · PO-5003 · fill 100% · price +8.9% · score 85",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Colorcoat Paints · PO-5004 · fill 0% · price 0.0% · score 33",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "PO due dates and QC rejections not in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 7060253111",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "fill rate from purchase receives, price from bill lines; quality marked missing; not added to totals: a proposal for approval, not money at stake",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Scorecard shared with the purchase head",
+   "closure": "Score above 60 on the next run",
+   "automation": "Needs a person to finish",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "7060253111"
+   },
+   "steps": [
+    "Purchase head meets the suppliers below 60",
+    "Develop an alternate source for repeat offenders"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Suppliers",
+      4
+     ],
+     [
+      "Below 60",
+      1
+     ],
+     [
+      "Weights used",
+      "fill 40 · price 20"
+     ],
+     [
+      "Suppliers to review",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC42-1",
+   "uc": "UC42",
+   "party": "Tax-audit pack FY 2026-27",
+   "title": "Tax-audit pack FY 2026-27: 6 tax-audit points collected so far",
+   "severity": "medium",
+   "type": "audit_pack",
+   "action": "Year-end audit pack",
+   "label": "Year-end audit pack",
+   "kind": "protect",
+   "amount": 0,
+   "days": 0,
+   "why": "s.40A(3) cash above Rs 10,000: 4 (₹4.35 L) · s.43B(h) MSME dues: 2 (₹2.55 L) · TDS default s.194C / s.40(a)(ia): 1 (₹36,000) · GST input credit differences and blocked credit: 6 (₹32,653) · Duplicate bills and payments: 4 (₹4.35 L) · Year-end accruals: 1 (₹20,000)",
+   "subject": "Tax-audit points so far",
+   "body": "Hi,\n\n  s.40A(3) cash above Rs 10,000: 4 (₹4,35,260)\n  s.43B(h) MSME dues: 2 (₹2,54,960)\n  TDS default s.194C / s.40(a)(ia): 1 (₹36,000)\n  GST input credit differences and blocked credit: 6 (₹32,653)\n  Duplicate bills and payments: 4 (₹4,35,260)\n  Year-end accruals: 1 (₹20,000)\n\nFlowIQ",
+   "owner": "finance_head",
+   "root": "Collected from the other checks so the year-end Form 3CD work starts from evidence, not memory. Still missing: fixed asset register, related-party list, statutory dues (PF/ESI), stock count",
+   "rule": "UC42.zoho",
+   "refs": "",
+   "sla": 30,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "s.40A(3) cash above Rs 10,000 — UC4 · 4 findings · ₹4,35,260",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "s.43B(h) MSME dues — UC18 · 2 findings · ₹2,54,960",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "TDS default s.194C / s.40(a)(ia) — UC17 · 1 finding · ₹36,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "GST input credit differences and blocked credit — UC6 · 6 findings · ₹32,653",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Duplicate bills and payments — UC4 · 4 findings · ₹4,35,260",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Year-end accruals — UC33 · 1 finding · ₹20,000",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "Fixed asset register, related parties, PF/ESI, stock count",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "developertaxlegit1@gmail.com · 6397239921",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "points taken from the other checks on this data; not added to totals: a proposal for approval, not money at stake",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Pack shared with the auditor",
+   "closure": "Each point closed or disclosed",
+   "automation": "Needs a person to finish",
+   "contact": {
+    "email": "developertaxlegit1@gmail.com",
+    "phone": "6397239921"
+   },
+   "steps": [
+    "Accountant reviews each point monthly",
+    "Shared with the tax auditor in April"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Points",
+      6
+     ],
+     [
+      "Missing inputs",
+      "4"
+     ],
+     [
+      "Points ready for 3CD",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Z-UC41-1",
+   "uc": "UC41",
+   "party": "Cash forecast",
+   "title": "Cash forecast: Cash ₹26.39 L today → ₹28.96 L in 13 weeks (before overdue collections)",
+   "severity": "low",
+   "type": "cash_forecast_review",
+   "action": "Cash forecast review",
+   "label": "Cash forecast review",
+   "kind": "protect",
+   "amount": 0,
+   "days": 0,
+   "why": "Inflows ₹6,02,980 from invoices not yet due; outflows ₹3,46,200 (payment run, bills by due date, canteen ₹21,000 a month). Overdue receivables of ₹26,61,500 are not assumed.",
+   "subject": "13-week cash forecast",
+   "body": "Hi,\n\n  Week  1  08-12-2026  in    ₹3,42,200  out    ₹2,83,200  close    ₹26,98,122\n  Week  2  15-12-2026  in    ₹2,01,780  out           ₹0  close    ₹28,99,902\n  Week  3  22-12-2026  in           ₹0  out           ₹0  close    ₹28,99,902\n  Week  4  29-12-2026  in      ₹59,000  out           ₹0  close    ₹29,58,902\n  Week  5  05-01-2027  in           ₹0  out      ₹21,000  close    ₹29,37,902\n  Week  6  12-01-2027  in           ₹0  out           ₹0  close    ₹29,37,902\n  Week  7  19-01-2027  in           ₹0  out           ₹0  close    ₹29,37,902\n  Week  8  26-01-2027  in           ₹0  out           ₹0  close    ₹29,37,902\n  Week  9  02-02-2027  in           ₹0  out      ₹21,000  close    ₹29,16,902\n  Week 10  09-02-2027  in           ₹0  out           ₹0  close    ₹29,16,902\n  Week 11  16-02-2027  in           ₹0  out           ₹0  close    ₹29,16,902\n  Week 12  23-02-2027  in           ₹0  out           ₹0  close    ₹29,16,902\n  Week 13  02-03-2027  in           ₹0  out      ₹21,000  close    ₹28,95,902\n\nOverdue receivables of ₹26,61,500 are shown apart, not assumed.\n\nFlowIQ",
+   "owner": "finance_head",
+   "root": "Lowest point in the 13 weeks: ₹26.98 L. Missing: GST, TDS and salary outflows are not in Zoho, so they are not in the forecast",
+   "rule": "UC41.zoho",
+   "refs": "",
+   "sla": 7,
+   "followup": 7,
+   "checks": [
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 1 (08-12-2026) · in ₹3,42,200 · out ₹2,83,200 · closing ₹26,98,122",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 2 (15-12-2026) · in ₹2,01,780 · out ₹0 · closing ₹28,99,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 3 (22-12-2026) · in ₹0 · out ₹0 · closing ₹28,99,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 4 (29-12-2026) · in ₹59,000 · out ₹0 · closing ₹29,58,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 5 (05-01-2027) · in ₹0 · out ₹21,000 · closing ₹29,37,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 6 (12-01-2027) · in ₹0 · out ₹0 · closing ₹29,37,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 7 (19-01-2027) · in ₹0 · out ₹0 · closing ₹29,37,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 8 (26-01-2027) · in ₹0 · out ₹0 · closing ₹29,37,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 9 (02-02-2027) · in ₹0 · out ₹21,000 · closing ₹29,16,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 10 (09-02-2027) · in ₹0 · out ₹0 · closing ₹29,16,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 11 (16-02-2027) · in ₹0 · out ₹0 · closing ₹29,16,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 12 (23-02-2027) · in ₹0 · out ₹0 · closing ₹29,16,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Record in Zoho Books / Inventory",
+     "result": "Week 13 (02-03-2027) · in ₹0 · out ₹21,000 · closing ₹28,95,902",
+     "source": "Real-Zoho"
+    },
+    {
+     "check": "Not available",
+     "result": "GST, TDS and payroll payments not in Zoho",
+     "source": "Missing"
+    },
+    {
+     "check": "Contact on file",
+     "result": "amanchauhan30072002@gmail.com · 8860725996",
+     "source": "Real-Zoho"
+    }
+   ],
+   "review": "due dates of open invoices and bills; recurring costs from the last three months; not added to totals: a proposal for approval, not money at stake",
+   "evidence": {
+    "label": "Evidence from Zoho",
+    "found": {}
+   },
+   "after": "Finance head reviews the forecast",
+   "closure": "Reviewed; refreshed on the next sync",
+   "automation": "Needs a person to finish",
+   "contact": {
+    "email": "amanchauhan30072002@gmail.com",
+    "phone": "8860725996"
+   },
+   "steps": [
+    "Finance head reviews",
+    "Refreshed on every sync"
+   ],
+   "table": {
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Opening",
+      "₹26,39,122"
+     ],
+     [
+      "Week 13",
+      "₹28,95,902"
+     ],
+     [
+      "Overdue, not assumed",
+      "₹26,61,500"
+     ],
+     [
+      "Week-13 cash",
+      "₹28,95,902"
+     ],
+     [
+      "If overdue is collected",
+      "₹55,57,402"
+     ]
+    ]
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "uc": "UC22",
+   "title": "Precision Bearing Co.: Precision Bearings Ltd and Precision Bearing Co. share one GSTIN",
+   "reason": "Same document already counted under UC4-2",
+   "amount": 53100
+  },
+  {
+   "uc": "UC20",
+   "title": "Bharat Copper Industries: ₹1,84,080 paid 68 days ago and not set against any bill",
+   "reason": "Same document already counted under UC4-3",
+   "amount": 184080
+  },
+  {
+   "uc": "UC23",
+   "title": "Purchase approvals: 3 bills booked before their purchase order",
+   "reason": "Same document already counted under UC4-1",
+   "amount": 438960
+  },
+  {
+   "uc": "UC10",
+   "title": "Precision Bearings Ltd: Ball Bearing 6203: ₹49 vs ₹45 average (+8.9%)",
+   "reason": "Same document already counted under UC7-2",
+   "amount": 4720
+  },
+  {
+   "uc": "UC10",
+   "title": "Colorcoat Paints: Industrial Enamel Paint: ₹260 vs ₹240 average (+8.3%)",
+   "reason": "Same document already counted under UC7-3",
+   "amount": 1180
+  }
+ ],
+ "playbooks": {
+  "UC1": {
+   "name": "Receivables & DSO",
+   "steps": [
+    "Open invoices past due, grouped per customer, with unapplied receipts and credit notes netted off before any reminder goes out. Reminder level by days overdue (playbook L0-L4)."
+   ],
+   "verify": "A receipt from the customer appears in Zoho against these invoices"
+  },
+  "UC2": {
+   "name": "Credit-limit breach",
+   "steps": [
+    "Utilisation = (outstanding + open sales orders) / credit limit. Warn 80%, high 100%, critical 120%; no limit flagged above Rs 5,00,000."
+   ],
+   "verify": "Utilisation drops below 80% on the next sync, or a new limit is set in Zoho"
+  },
+  "UC3": {
+   "name": "Overdue + new dispatch",
+   "steps": [
+    "New invoices, delivery challans and open sales orders raised while the customer already had Rs 25,000+ overdue. Medium from 1 day, high once the oldest item is 90+ days."
+   ],
+   "verify": "Overdue is paid, or an authorised exception (who and why) is recorded"
+  },
+  "UC4": {
+   "name": "Duplicate invoice/payment",
+   "steps": [
+    "Bill numbers normalised (separators, leading zeros) per GSTIN, the same invoice under two vendor masters, payments with no bill, and cash over Rs 10,000 a day to one payee (s.40A(3))."
+   ],
+   "verify": "The duplicate is voided, or a refund / vendor credit appears in Zoho"
+  },
+  "UC5": {
+   "name": "Early payment / DPO",
+   "steps": [
+    "Bills paid 10+ days before the due date (fact only) and penalties, interest and late fees already booked as expenses."
+   ],
+   "verify": "Next payments to this supplier are made on the due date"
+  },
+  "UC6": {
+   "name": "GST input credit (books vs GSTR-2B)",
+   "steps": [
+    "October 2026 purchase bills in Zoho matched to the GSTR-2B file by GSTIN + invoice number, then amount; reverse charge and section 17(5) blocked credit listed separately."
+   ],
+   "verify": "The invoice appears correctly in the next GSTR-2B"
+  },
+  "UC7": {
+   "name": "PO - receipt - bill 3-way match",
+   "steps": [
+    "Each bill line against its purchase order and purchase receive: rate tolerance 1%, quantity tolerance 0."
+   ],
+   "verify": "A vendor credit or the missing goods receipt appears in Zoho"
+  },
+  "UC8": {
+   "name": "Customer invoice validation",
+   "steps": [
+    "Invoice rate against sales order and price list (1% tolerance), customer PO reference, tax type against place of supply, and GSTIN check digit."
+   ],
+   "verify": "A credit note or revised invoice appears in Zoho"
+  },
+  "UC10": {
+   "name": "Raw-material price variance",
+   "steps": [
+    "Latest purchase rate per item against the weighted-average rate of the previous 90 days (increase above 5%), and the same item from two suppliers."
+   ],
+   "verify": "The next bill comes in at the agreed rate"
+  },
+  "UC13": {
+   "name": "Supplier performance scorecard",
+   "steps": [
+    "Each supplier scored on delivery (40), quality (40) and price (20); below 60 is flagged. Zoho has no PO due dates or QC register, so delivery uses fill rate and quality is left out."
+   ],
+   "verify": "Score above 60 on the next run"
+  },
+  "UC17": {
+   "name": "TDS compliance",
+   "steps": [
+    "TDS on payments that attract it: s.194C contracts (Rs 30,000 a bill or Rs 1,00,000 a year), s.194Q purchases above Rs 50 L. Zoho shows no TDS on any bill."
+   ],
+   "verify": "TDS deducted and challan deposited, visible in Zoho"
+  },
+  "UC18": {
+   "name": "MSME 45-day payment compliance",
+   "steps": [
+    "Bills of micro / small suppliers (vendor master) paid or open beyond the limit: agreed terms up to 45 days, else 15 days (MSMED Act s.15). Unpaid at year end loses the deduction (s.43B(h))."
+   ],
+   "verify": "Payment to the MSME supplier appears in Zoho"
+  },
+  "UC19": {
+   "name": "Vendor payment run proposal",
+   "steps": [
+    "Bills due in the next 15 days plus overdue ones, MSME first, advances adjusted; bills with an open hold (duplicate, overbilling, missing receipt, KYC) left out with the reason. FlowIQ never pays."
+   ],
+   "verify": "Payments matching the list appear in Zoho"
+  },
+  "UC20": {
+   "name": "Supplier advances & excess payments",
+   "steps": [
+    "Supplier payments not set against a bill, advances older than 60 days and supplier ledgers in debit."
+   ],
+   "verify": "The advance is applied to a bill or refunded in Zoho"
+  },
+  "UC22": {
+   "name": "Duplicate / suspicious suppliers",
+   "steps": [
+    "Same GSTIN / PAN / mobile / email across vendor masters, and vendors with no GSTIN, PAN and email."
+   ],
+   "verify": "GSTIN / PAN recorded on the vendor, or the master merged / blocked"
+  },
+  "UC23": {
+   "name": "Purchase policy compliance",
+   "steps": [
+    "Bills split under the approval limit, purchases without a PO where POs are the practice, and POs raised after the bill (within 30 days)."
+   ],
+   "verify": "Exception recorded or PO practice confirmed"
+  },
+  "UC33": {
+   "name": "Period-end cut-off",
+   "steps": [
+    "Recurring expenses (booked in 4 of the last 6 months) missing for the month, goods received not billed, and annual payments charged fully to expense."
+   ],
+   "verify": "The accrual or the supplier bill appears in Zoho"
+  },
+  "UC41": {
+   "name": "Cash flow forecast (13 weeks)",
+   "steps": [
+    "Opening bank and cash, receivables not yet due by due date (overdue shown apart), payables by due date and recurring costs. Inference, to be confirmed."
+   ],
+   "verify": "Reviewed; refreshed on the next sync"
+  },
+  "UC42": {
+   "name": "Audit & tax-audit pack",
+   "steps": [
+    "Tax-audit points collected from the other checks (cash limit, MSME, TDS, GST) plus the data still missing."
+   ],
+   "verify": "Each point closed or disclosed"
+  }
+ },
+ "ucs": [
+  {
+   "uc": "UC1",
+   "name": "Receivables & DSO",
+   "short": "Collections",
+   "method": "Overdue customer bills, ageing and DSO.",
+   "area": "rec",
+   "na": ""
+  },
+  {
+   "uc": "UC2",
+   "name": "Credit-limit breach",
+   "short": "Credit limits",
+   "method": "Customer exposure versus credit limit set in Zoho.",
+   "area": "rec",
+   "na": ""
+  },
+  {
+   "uc": "UC3",
+   "name": "Overdue + new dispatch",
+   "short": "Dispatch hold",
+   "method": "New sales invoice or delivery to a customer already overdue.",
+   "area": "rec",
+   "na": ""
+  },
+  {
+   "uc": "UC4",
+   "name": "Duplicate invoice/payment",
+   "short": "Duplicates",
+   "method": "Same supplier bill booked twice, or the same payment made twice.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC5",
+   "name": "Early payment / DPO",
+   "short": "Vendor payments",
+   "method": "Payments made well before the due date (fact only), and interest / penalties / late fees booked.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC6",
+   "name": "GST input credit (purchase register vs GSTR-2B)",
+   "short": "GST credit",
+   "method": "Every purchase bill in Zoho matched with the supplier-reported GSTR-2B, bill by bill, month by month.",
+   "area": "gst",
+   "na": ""
+  },
+  {
+   "uc": "UC7",
+   "name": "PO - receipt note - bill 3-way match",
+   "short": "Purchase match",
+   "method": "Supplier bills checked item by item against the Purchase Order rate and the quantity received on the Receipt Note.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC8",
+   "name": "Customer invoice validation (rejection risk)",
+   "short": "Invoice checks",
+   "method": "Sales invoices checked for what a customer rejects them for - GSTIN, tax type vs place of supply, rate vs sales order / price list.",
+   "area": "rec",
+   "na": ""
+  },
+  {
+   "uc": "UC9",
+   "name": "Amazon marketplace reconciliation (Zoho vs Seller Central)",
+   "short": "Amazon reco",
+   "method": "Every Amazon order, refund, settlement, payout, fee, TCS / TDS credit, Amazon fee invoice and FBA stock movement checked against Zoho.",
+   "area": "mkt",
+   "na": "No Amazon sales or Seller Central data"
+  },
+  {
+   "uc": "UC10",
+   "name": "Raw-material price variance",
+   "short": "Price variance",
+   "method": "Item purchase rates compared with the item's own history and with other suppliers.",
+   "area": "proc",
+   "na": ""
+  },
+  {
+   "uc": "UC11",
+   "name": "BOM-driven material reorder",
+   "short": "BOM reorder",
+   "method": "Open sales orders exploded through the bill of materials against stock, open POs and reorder levels.",
+   "area": "proc",
+   "na": "No bill of materials or reorder levels in Zoho"
+  },
+  {
+   "uc": "UC12",
+   "name": "Excess / emergency purchasing",
+   "short": "Excess purchase",
+   "method": "Purchases that push stock above the planned cover, and unplanned purchases without a PO at a premium.",
+   "area": "proc",
+   "na": ""
+  },
+  {
+   "uc": "UC13",
+   "name": "Supplier performance scorecard",
+   "short": "Supplier scorecard",
+   "method": "Each supplier scored on delivery, quality rejections and price movement.",
+   "area": "proc",
+   "na": ""
+  },
+  {
+   "uc": "UC14",
+   "name": "Quality rejection and debit-note tracking",
+   "short": "QC rejections",
+   "method": "Rejections recorded at QC matched with the debit notes in Zoho.",
+   "area": "proc",
+   "na": "No QC rejection register"
+  },
+  {
+   "uc": "UC15",
+   "name": "Job-work material tracking",
+   "short": "Job work",
+   "method": "Material sent to job workers (job-worker godowns) matched with returns and job-work bills.",
+   "area": "proc",
+   "na": "No job-work godowns or challans"
+  },
+  {
+   "uc": "UC16",
+   "name": "Freight and landed-cost check",
+   "short": "Freight",
+   "method": "Freight bills checked against the transporter's rate card and the goods actually received.",
+   "area": "proc",
+   "na": "No transporter rate card"
+  },
+  {
+   "uc": "UC17",
+   "name": "TDS compliance (deduction, deposit, return)",
+   "short": "TDS",
+   "method": "TDS deducted on every payment that attracts it, deposited on time and reported in the return.",
+   "area": "tax",
+   "na": ""
+  },
+  {
+   "uc": "UC18",
+   "name": "MSME 45-day payment compliance",
+   "short": "MSME 45 days",
+   "method": "Bills of micro / small suppliers paid or outstanding beyond the legal limit.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC19",
+   "name": "Vendor payment run proposal",
+   "short": "Payment run",
+   "method": "A proposed payment list for the coming days, MSME and statutory first, holds and advances applied.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC20",
+   "name": "Supplier advances and excess payments",
+   "short": "Supplier advances",
+   "method": "Advances not adjusted, payments above the bill and supplier ledgers in debit.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC21",
+   "name": "Vendor bank-detail change",
+   "short": "Vendor bank change",
+   "method": "Bank-detail changes on supplier masters followed by payments.",
+   "area": "pay",
+   "na": "No vendor bank-detail change log"
+  },
+  {
+   "uc": "UC22",
+   "name": "Duplicate / suspicious suppliers",
+   "short": "Vendor master",
+   "method": "Supplier masters with duplicate identities, missing KYC or links to employees / customers.",
+   "area": "pay",
+   "na": ""
+  },
+  {
+   "uc": "UC23",
+   "name": "Purchase policy compliance",
+   "short": "Purchase policy",
+   "method": "Bills split under the approval limit, purchases without a PO and POs raised after the bill.",
+   "area": "proc",
+   "na": ""
+  },
+  {
+   "uc": "UC24",
+   "name": "Supplier statement reconciliation",
+   "short": "Supplier statements",
+   "method": "Supplier statements of account compared with the supplier ledger.",
+   "area": "pay",
+   "na": "No supplier statements of account"
+  },
+  {
+   "uc": "UC25",
+   "name": "Capex vs revenue classification",
+   "short": "Capex vs revenue",
+   "method": "Asset purchases charged to expenses and running expenses charged to fixed assets.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC26",
+   "name": "Month-end close tracker",
+   "short": "Close tracker",
+   "method": "Close checklist status, with the status of checkable tasks read from the books and the other use cases.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC27",
+   "name": "Bank reconciliation",
+   "short": "Bank reco",
+   "method": "Bank ledger in Zoho matched with the bank statement.",
+   "area": "close",
+   "na": "No bank statement"
+  },
+  {
+   "uc": "UC28",
+   "name": "Production cost and yield variance",
+   "short": "Production variance",
+   "method": "Material used per production batch vs the BOM; scrap vs norm; price variance vs standard cost.",
+   "area": "inv",
+   "na": "No production / BOM consumption entries"
+  },
+  {
+   "uc": "UC29",
+   "name": "WIP valuation",
+   "short": "WIP valuation",
+   "method": "Work in progress per the shop-floor register vs the WIP held in the books.",
+   "area": "inv",
+   "na": "No shop-floor WIP register"
+  },
+  {
+   "uc": "UC30",
+   "name": "Inventory valuation and NRV",
+   "short": "Inventory NRV",
+   "method": "Stock valued above net realisable value, non-moving and slow-moving stock.",
+   "area": "inv",
+   "na": ""
+  },
+  {
+   "uc": "UC31",
+   "name": "Physical vs book stock",
+   "short": "Physical stock",
+   "method": "The physical count sheet compared with book stock by item and godown.",
+   "area": "inv",
+   "na": "No physical count sheet"
+  },
+  {
+   "uc": "UC32",
+   "name": "Overhead absorption",
+   "short": "Overheads",
+   "method": "Factory overheads incurred vs overheads absorbed into production.",
+   "area": "inv",
+   "na": "No production overhead absorption"
+  },
+  {
+   "uc": "UC33",
+   "name": "Period-end cut-off - accruals, provisions and prepaids",
+   "short": "Cut-off & accruals",
+   "method": "Recurring expenses missing for the period, goods received not billed, and annual payments charged fully to expense.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC34",
+   "name": "Fixed asset register and depreciation",
+   "short": "Fixed assets",
+   "method": "The fixed asset register compared with the books: additions, disposals and depreciation booked.",
+   "area": "close",
+   "na": "No fixed asset register"
+  },
+  {
+   "uc": "UC36",
+   "name": "Suspense and clearing accounts",
+   "short": "Suspense",
+   "method": "Open items in suspense / clearing ledgers.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC37",
+   "name": "Journal and ledger review",
+   "short": "Journal review",
+   "method": "Manual journals with risk patterns, and ledgers with the wrong balance nature.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC38",
+   "name": "GST output three-way reconciliation",
+   "short": "GST output",
+   "method": "Books vs GSTR-1 vs GSTR-3B: output tax and input credit by month.",
+   "area": "gst",
+   "na": "No GSTR-1 / GSTR-3B files"
+  },
+  {
+   "uc": "UC39",
+   "name": "Payroll and statutory dues",
+   "short": "Payroll dues",
+   "method": "Payroll register vs salary bookings; PF / ESI deducted vs deposited and on time.",
+   "area": "tax",
+   "na": "No payroll register or PF / ESI"
+  },
+  {
+   "uc": "UC40",
+   "name": "Budget vs actual",
+   "short": "Budget vs actual",
+   "method": "Actual expenses by ledger and month against the budget.",
+   "area": "close",
+   "na": "No budget"
+  },
+  {
+   "uc": "UC41",
+   "name": "Cash flow and working-capital forecast",
+   "short": "Cash forecast",
+   "method": "13-week cash forecast from due dates, open orders and recurring / statutory payments.",
+   "area": "close",
+   "na": ""
+  },
+  {
+   "uc": "UC42",
+   "name": "Audit and tax-audit preparation",
+   "short": "Audit pack",
+   "method": "A year-to-date audit pack: tax-audit data points from the other use cases and the documents still missing.",
+   "area": "close",
+   "na": ""
+  }
+ ],
+ "areas": [
+  [
+   "rec",
+   "Receivables"
+  ],
+  [
+   "pay",
+   "Payables"
+  ],
+  [
+   "gst",
+   "GST"
+  ],
+  [
+   "proc",
+   "Procurement"
+  ],
+  [
+   "tax",
+   "TDS & payroll"
+  ],
+  [
+   "inv",
+   "Inventory & costing"
+  ],
+  [
+   "close",
+   "Close & reporting"
+  ],
+  [
+   "mkt",
+   "Marketplace"
+  ],
+  [
+   "more",
+   "More checks"
+  ]
+ ]
+}

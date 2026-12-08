@@ -1,0 +1,206 @@
+{
+ "generated_at": "2026-12-08",
+ "source": "Zoho Books (read-only)",
+ "companies": {
+  "saarthi": {
+   "pl": {
+    "revenue": 3449400,
+    "purchases": 2082740,
+    "direct_expenses": 0,
+    "direct_costs": 2082740,
+    "gross_profit_before_stock": 1366660,
+    "operating_expenses": 127180,
+    "other_income": 0,
+    "ebitda": 1239480,
+    "depreciation": 0,
+    "ebit": 1239480,
+    "interest": 4750,
+    "pbt_before_stock": 1234730
+   },
+   "bs": {
+    "cash_bank": 2639122,
+    "cash_bank_open": 2639122,
+    "bank_od": 0,
+    "secured_loans": 0,
+    "unsecured_loans": 0,
+    "loans_total": 0,
+    "loans_total_open": 0,
+    "fixed_assets_net": 0,
+    "fixed_assets_net_open": 0,
+    "capital": 0,
+    "receivables": 3264480,
+    "payables": 888068,
+    "stock": 3363760
+   },
+   "monthly": [
+    {
+     "period": "2026-04",
+     "revenue": 294000,
+     "direct_costs": 176400,
+     "gross_profit_before_stock": 117600,
+     "operating_expenses": 0,
+     "other_income": 0,
+     "ebitda": 117600,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 117600
+    },
+    {
+     "period": "2026-05",
+     "revenue": 78000,
+     "direct_costs": 46800,
+     "gross_profit_before_stock": 31200,
+     "operating_expenses": 20000,
+     "other_income": 0,
+     "ebitda": 11200,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 11200
+    },
+    {
+     "period": "2026-06",
+     "revenue": 133400,
+     "direct_costs": 80040,
+     "gross_profit_before_stock": 53360,
+     "operating_expenses": 20000,
+     "other_income": 0,
+     "ebitda": 33360,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 33360
+    },
+    {
+     "period": "2026-07",
+     "revenue": 226000,
+     "direct_costs": 135600,
+     "gross_profit_before_stock": 90400,
+     "operating_expenses": 20000,
+     "other_income": 0,
+     "ebitda": 70400,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 70400
+    },
+    {
+     "period": "2026-08",
+     "revenue": 975000,
+     "direct_costs": 585000,
+     "gross_profit_before_stock": 390000,
+     "operating_expenses": 23180,
+     "other_income": 0,
+     "ebitda": 366820,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 366820
+    },
+    {
+     "period": "2026-09",
+     "revenue": 780000,
+     "direct_costs": 468000,
+     "gross_profit_before_stock": 312000,
+     "operating_expenses": 24000,
+     "other_income": 0,
+     "ebitda": 288000,
+     "depreciation": 0,
+     "interest": 4750,
+     "pbt_before_stock": 283250
+    },
+    {
+     "period": "2026-10",
+     "revenue": 257000,
+     "direct_costs": 172100,
+     "gross_profit_before_stock": 84900,
+     "operating_expenses": 20000,
+     "other_income": 0,
+     "ebitda": 64900,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 64900
+    },
+    {
+     "period": "2026-11",
+     "revenue": 706000,
+     "direct_costs": 418800,
+     "gross_profit_before_stock": 287200,
+     "operating_expenses": 0,
+     "other_income": 0,
+     "ebitda": 287200,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 287200
+    },
+    {
+     "period": "2026-12",
+     "revenue": 0,
+     "direct_costs": 0,
+     "gross_profit_before_stock": 0,
+     "operating_expenses": 0,
+     "other_income": 0,
+     "ebitda": 0,
+     "depreciation": 0,
+     "interest": 0,
+     "pbt_before_stock": 0
+    }
+   ],
+   "expenses": [
+    {
+     "ledger": "Cost of Goods Sold",
+     "group": "Cost of Goods Sold",
+     "class": "direct_exp",
+     "amount": 2082740
+    },
+    {
+     "ledger": "Staff Welfare - Food & Beverages",
+     "group": "Operating Expense",
+     "class": "opex",
+     "amount": 120000
+    },
+    {
+     "ledger": "Interest on Delayed Payment",
+     "group": "Operating Expense",
+     "class": "interest",
+     "amount": 4750
+    },
+    {
+     "ledger": "Office Supplies",
+     "group": "Operating Expense",
+     "class": "opex",
+     "amount": 4000
+    },
+    {
+     "ledger": "GST Late Fee",
+     "group": "Operating Expense",
+     "class": "opex",
+     "amount": 2000
+    },
+    {
+     "ledger": "Supplier Late Payment Charges",
+     "group": "Operating Expense",
+     "class": "opex",
+     "amount": 1180
+    }
+   ],
+   "checks": {
+    "vouchers": 78,
+    "from": "2026-04-01",
+    "to": "2026-12-08",
+    "ledgers": 24,
+    "unmapped_ledgers": 0,
+    "opening_difference": 0.0,
+    "closing_difference": 0.0,
+    "has_stock_ledgers": true
+   },
+   "credit_notes": {
+    "2026-04": 0,
+    "2026-05": 0,
+    "2026-06": 0,
+    "2026-07": 0,
+    "2026-08": 0,
+    "2026-09": 0,
+    "2026-10": 0,
+    "2026-11": 0,
+    "2026-12": 0
+   }
+  }
+ }
+}
